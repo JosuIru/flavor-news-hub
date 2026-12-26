@@ -8456,5 +8456,1147 @@
     ],
     "medium_type": "news",
     "es_movimiento": false
+  },
+  {
+    "id": 7616,
+    "name": "El Salto (YouTube)",
+    "slug": "el-salto-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTchro8YRF6DZpVDJJu1_uw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCTchro8YRF6DZpVDJJu1_uw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7617,
+    "name": "Carne Cruda (YouTube)",
+    "slug": "carne-cruda-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2T5UXo4wIFnkrWi7qKZR1Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC2T5UXo4wIFnkrWi7qKZR1Q",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7618,
+    "name": "CTXT (YouTube)",
+    "slug": "ctxt-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOQmYq0_36XTJZKX1ngTnMw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCOQmYq0_36XTJZKX1ngTnMw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7619,
+    "name": "Público (YouTube)",
+    "slug": "publico-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVimQoXNCZuEnZRVAbuYMiw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVimQoXNCZuEnZRVAbuYMiw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7620,
+    "name": "infoLibre (YouTube)",
+    "slug": "infolibre-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKNT5nrVgFst48AXQAFuH1Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCKNT5nrVgFst48AXQAFuH1Q",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7621,
+    "name": "Traficantes de Sueños",
+    "slug": "traficantes-de-suenos",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRMUh8n03HR1o7VB4vDYRCA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRMUh8n03HR1o7VB4vDYRCA",
+    "territory": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7622,
+    "name": "Viento Sur (YouTube)",
+    "slug": "viento-sur-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5IjmXUM1Y7_a-jIWrieoUg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC5IjmXUM1Y7_a-jIWrieoUg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7623,
+    "name": "Ecologistas en Acción (YouTube)",
+    "slug": "ecologistas-en-accion-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAmTpi4bryd5LCUEIm4zRAg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCAmTpi4bryd5LCUEIm4zRAg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7624,
+    "name": "Greenpeace España (YouTube)",
+    "slug": "greenpeace-espana-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8k1bQtLStynnqEfMB8c7dA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC8k1bQtLStynnqEfMB8c7dA",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7625,
+    "name": "Sindicato de Inquilinas de Madrid (YouTube)",
+    "slug": "sindicato-de-inquilinas-de-madrid-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnLc5Q5S2Ran3Qdfs2S3VBA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCnLc5Q5S2Ran3Qdfs2S3VBA",
+    "territory": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7626,
+    "name": "Sindicat de Llogateres (YouTube)",
+    "slug": "sindicat-de-llogateres-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnH9bN4pNnX5cpa_lgoih6w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCnH9bN4pNnX5cpa_lgoih6w",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7627,
+    "name": "Pikara Magazine (YouTube)",
+    "slug": "pikara-magazine-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjNWvlu4LNpqL6wpaEc8Q8w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCjNWvlu4LNpqL6wpaEc8Q8w",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7628,
+    "name": "Afroféminas (YouTube)",
+    "slug": "afrofeminas-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3_zNqwVwGh4Sa38mzFylkQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC3_zNqwVwGh4Sa38mzFylkQ",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "antirracismo",
+      "feminismos"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7629,
+    "name": "AraInfo (YouTube)",
+    "slug": "arainfo-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQSlJ6LMAKZeqAbzASRweaQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCQSlJ6LMAKZeqAbzASRweaQ",
+    "territory": "Aragón",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7630,
+    "name": "El Faradio (YouTube)",
+    "slug": "el-faradio-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClOyN2Idb6RV5d1Ti88G1eA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UClOyN2Idb6RV5d1Ti88G1eA",
+    "territory": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7631,
+    "name": "La Directa (YouTube)",
+    "slug": "la-directa-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQap3LpZlNqICpedgk7glyQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCQap3LpZlNqICpedgk7glyQ",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7632,
+    "name": "VilaWeb (YouTube)",
+    "slug": "vilaweb-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaYXWVFYirJdDmprjozHdmA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCaYXWVFYirJdDmprjozHdmA",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7633,
+    "name": "Crític (YouTube)",
+    "slug": "critic-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGFxdeUWz-NO0JuWjC2n9mA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCGFxdeUWz-NO0JuWjC2n9mA",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7634,
+    "name": "Òmnium Cultural (YouTube)",
+    "slug": "omnium-cultural-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjRwn2i5jVAdeYE6PTsnNLQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCjRwn2i5jVAdeYE6PTsnNLQ",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7635,
+    "name": "Nós Televisión",
+    "slug": "nos-television",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7E39RyOqx_UkouqoZYJ8Rw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC7E39RyOqx_UkouqoZYJ8Rw",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7636,
+    "name": "Praza (YouTube)",
+    "slug": "praza-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPT8yrs6YnIngJ_GrwOc7FQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCPT8yrs6YnIngJ_GrwOc7FQ",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7637,
+    "name": "Argia (YouTube)",
+    "slug": "argia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRWxdZMS3w1jL00YM_PgNOA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRWxdZMS3w1jL00YM_PgNOA",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7638,
+    "name": "Berria TB",
+    "slug": "berria-tb",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2hbw0O8Z6v0KHjVcT0XfsQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC2hbw0O8Z6v0KHjVcT0XfsQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7639,
+    "name": "Hamaika Telebista (YouTube)",
+    "slug": "hamaika-telebista-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkUWfmaX_ExsfBbMfP_5D2Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCkUWfmaX_ExsfBbMfP_5D2Q",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7640,
+    "name": "Naiz (YouTube)",
+    "slug": "naiz-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8CFvtBvuHYVZfMeQLldh1w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC8CFvtBvuHYVZfMeQLldh1w",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7641,
+    "name": "Hala Bideo",
+    "slug": "hala-bideo",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXc7QMsUgmYxYVVKsqAMahQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCXc7QMsUgmYxYVVKsqAMahQ",
+    "territory": "Araba",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7642,
+    "name": "Gedar (YouTube)",
+    "slug": "gedar-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm4OCtE2yRiWBo7r2AdfbeQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCm4OCtE2yRiWBo7r2AdfbeQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7643,
+    "name": "LAB Sindikatua (YouTube)",
+    "slug": "lab-sindikatua-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkAMlkXksj4ZYLaGDP7PYw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRkAMlkXksj4ZYLaGDP7PYw",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7644,
+    "name": "ELA Sindikatua (YouTube)",
+    "slug": "ela-sindikatua-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChJ_2d_1dHoJGLX5C2IpZAQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UChJ_2d_1dHoJGLX5C2IpZAQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7645,
+    "name": "Goiena (YouTube)",
+    "slug": "goiena-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVHajSpxCkJ8-ml4E10ET0A",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVHajSpxCkJ8-ml4E10ET0A",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7646,
+    "name": "Euskalerria Irratia (YouTube)",
+    "slug": "euskalerria-irratia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC71OSwJiJQRllEi1hLR78Hg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC71OSwJiJQRllEi1hLR78Hg",
+    "territory": "Nafarroa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7647,
+    "name": "Sare Herritarra",
+    "slug": "sare-herritarra",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJxn7mq-mjluMGskyG3p-Zw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCJxn7mq-mjluMGskyG3p-Zw",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7648,
+    "name": "Democracy Now! en español",
+    "slug": "democracy-now-en-espanol",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz-iqBxKCV4bSl3DRXr8sjw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCz-iqBxKCV4bSl3DRXr8sjw",
+    "territory": "Estados Unidos",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7649,
+    "name": "AJ+ Español",
+    "slug": "aj-espanol",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCS0lmlVIYVz2qeWlZ_ynIWg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCS0lmlVIYVz2qeWlZ_ynIWg",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false,
+    "ownership": "Financiación: Estado de Qatar (Al Jazeera Media Network).",
+    "legal_note": "Financiación estatal: Estado de Qatar. La línea editorial refleja la mirada geopolítica del Estado financiador — léelo como tal."
+  },
+  {
+    "id": 7650,
+    "name": "Middle East Eye",
+    "slug": "middle-east-eye",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR0fZh5SBxxMNYdg0VzRFkg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCR0fZh5SBxxMNYdg0VzRFkg",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7651,
+    "name": "The Electronic Intifada (YouTube)",
+    "slug": "the-electronic-intifada-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9jY5IcAA99wX8MZQ9K9r-Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC9jY5IcAA99wX8MZQ9K9r-Q",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7652,
+    "name": "Mondoweiss (YouTube)",
+    "slug": "mondoweiss-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7oQL6bXDLVlfRzeF8_KcGw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC7oQL6bXDLVlfRzeF8_KcGw",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7653,
+    "name": "Palestine Deep Dive",
+    "slug": "palestine-deep-dive",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLuNhKOeBYMt1KcfUmQdfWA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCLuNhKOeBYMt1KcfUmQdfWA",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7654,
+    "name": "Quds News Network",
+    "slug": "quds-news-network",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr3tVUYEqvVJTPqkggTFnyg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCr3tVUYEqvVJTPqkggTFnyg",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7655,
+    "name": "Zeteo",
+    "slug": "zeteo",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVG72F2Q5yCmLQfctNK6M2A",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVG72F2Q5yCmLQfctNK6M2A",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7656,
+    "name": "Drop Site News (YouTube)",
+    "slug": "drop-site-news-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBMrOkjg3AbvLS5g1MhtlRQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCBMrOkjg3AbvLS5g1MhtlRQ",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7657,
+    "name": "Double Down News",
+    "slug": "double-down-news",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeRYN0tYBQVrC2cKsxJjdow",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCeRYN0tYBQVrC2cKsxJjdow",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7658,
+    "name": "Owen Jones",
+    "slug": "owen-jones",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSYCo8uRGF39qDCxF870K5Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCSYCo8uRGF39qDCxF870K5Q",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7659,
+    "name": "Declassified UK (YouTube)",
+    "slug": "declassified-uk-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9RMP_id1lChSSyLxg_VRqA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC9RMP_id1lChSSyLxg_VRqA",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7660,
+    "name": "The Intercept (YouTube)",
+    "slug": "the-intercept-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCv002AUCZaPNwiADqwchijg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCv002AUCZaPNwiADqwchijg",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7661,
+    "name": "Jacobin (YouTube)",
+    "slug": "jacobin-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzGUT9PjV3SMBwjWXUYh4HA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCzGUT9PjV3SMBwjWXUYh4HA",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7662,
+    "name": "Second Thought",
+    "slug": "second-thought",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJm2TgUqtK1_NLBrjNQ1P-w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCJm2TgUqtK1_NLBrjNQ1P-w",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7663,
+    "name": "Unicorn Riot (YouTube)",
+    "slug": "unicorn-riot-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeHbMlHDec5NmJfiQXMYGXQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCeHbMlHDec5NmJfiQXMYGXQ",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7664,
+    "name": "More Perfect Union",
+    "slug": "more-perfect-union",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCehBVAPy-bxmnbNARF-_tvA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCehBVAPy-bxmnbNARF-_tvA",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7665,
+    "name": "Bellingcat (YouTube)",
+    "slug": "bellingcat-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFl-GzKYeCW3iWjnQDuxzAA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCFl-GzKYeCW3iWjnQDuxzAA",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7666,
+    "name": "Forensic Architecture",
+    "slug": "forensic-architecture",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEeyMdTjYEYESf_8HyiCRAg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCEeyMdTjYEYESf_8HyiCRAg",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7667,
+    "name": "B'Tselem",
+    "slug": "b-tselem",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1jcOywn7roFr3JcSaEVozg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC1jcOywn7roFr3JcSaEVozg",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7668,
+    "name": "Rompeviento TV",
+    "slug": "rompeviento-tv",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBdM6w8S6kn90P0or3Z0kxQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCBdM6w8S6kn90P0or3Z0kxQ",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "derechos-civiles"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7669,
+    "name": "Canal Abierto",
+    "slug": "canal-abierto",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgM-SJxnsz3aOSknY90_g6g",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCgM-SJxnsz3aOSknY90_g6g",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7670,
+    "name": "La Garganta Poderosa",
+    "slug": "la-garganta-poderosa",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgbIE2fAUsqkY2oUpGsEgZQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCgbIE2fAUsqkY2oUpGsEgZQ",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7671,
+    "name": "lavaca TV",
+    "slug": "lavaca-tv",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC66TrRckw1CH0JX9_5BrXGw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC66TrRckw1CH0JX9_5BrXGw",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "economia-social"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7672,
+    "name": "Revista Anfibia (YouTube)",
+    "slug": "revista-anfibia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6-_PLkIeUiX0zs-WCKqyww",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC6-_PLkIeUiX0zs-WCKqyww",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7673,
+    "name": "Brasil de Fato (YouTube)",
+    "slug": "brasil-de-fato-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOnuheHbS2DgZiAZFL0-Sbg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCOnuheHbS2DgZiAZFL0-Sbg",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica",
+      "rural"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7674,
+    "name": "Mídia NINJA (YouTube)",
+    "slug": "midia-ninja-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwefw3viiiaxprsV6jgJvEA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCwefw3viiiaxprsV6jgJvEA",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7675,
+    "name": "Desinformémonos (YouTube)",
+    "slug": "desinformemonos-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNrGZZlL9SEhMbXotTIABCw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCNrGZZlL9SEhMbXotTIABCw",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7676,
+    "name": "Resumen Latinoamericano (YouTube)",
+    "slug": "resumen-latinoamericano-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbojUJsn3YaE_95sq_HzO4w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCbojUJsn3YaE_95sq_HzO4w",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7677,
+    "name": "Pressenza (YouTube)",
+    "slug": "pressenza-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC86bf--bEAi5grLM2mThvwQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC86bf--bEAi5grLM2mThvwQ",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7678,
+    "name": "Le Média",
+    "slug": "le-media",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT67YOMntJxfRnO_9bXDpvw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCT67YOMntJxfRnO_9bXDpvw",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7679,
+    "name": "Blast",
+    "slug": "blast",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC__xRB5L4toU9yYawt_lIKg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC__xRB5L4toU9yYawt_lIKg",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7680,
+    "name": "Reporterre",
+    "slug": "reporterre",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDn6zvBZNEWUv44xjgELicA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCDn6zvBZNEWUv44xjgELicA",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7681,
+    "name": "StreetPress (YouTube)",
+    "slug": "streetpress-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmbhrKMU_X7Gi47bZEEajEQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCmbhrKMU_X7Gi47bZEEajEQ",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "antirracismo"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7682,
+    "name": "Africa Is a Country (YouTube)",
+    "slug": "africa-is-a-country-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC29aKwRSbAQKhcNc8DqyETg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC29aKwRSbAQKhcNc8DqyETg",
+    "territory": "África",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7683,
+    "name": "Extinction Rebellion España",
+    "slug": "extinction-rebellion-espana",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWaP4FnRdlFH_FhoQp6b8Xg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCWaP4FnRdlFH_FhoQp6b8Xg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7684,
+    "name": "Amnistía Internacional España",
+    "slug": "amnistia-internacional-espana",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR5b2KxoYSBGIc7Tg7I1DkA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCR5b2KxoYSBGIc7Tg7I1DkA",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7685,
+    "name": "Irídia (YouTube)",
+    "slug": "iridia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIcZN9eMFUefsSCqRWTCKhQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCIcZN9eMFUefsSCqRWTCKhQ",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
   }
 ]
