@@ -227,7 +227,7 @@ class ReproductorRadioNotifier extends StateNotifier<EstadoReproductor> {
       tag: MediaItem(
         id: '${radio.id}',
         title: radio.name,
-        album: radio.territory.isEmpty ? 'Flavor News Hub' : radio.territory,
+        album: radio.territory.isEmpty ? 'Ibaitik itsasora' : radio.territory,
         artist: radio.territory,
       ),
     );

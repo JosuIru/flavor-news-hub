@@ -9,7 +9,7 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get appName => 'Flavor News Hub';
+  String get appName => 'Ibaitik itsasora';
 
   @override
   String get appTagline => 'Medios alternativos y colectivos que se organizan';
@@ -487,7 +487,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get shareAppMessage =>
-      'Flavor News Hub — Una app, todos los medios alternativos\n\nQué encontrarás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por fecha. Sin algoritmo.\n• Vídeos y canales de TV libres.\n• Radios en directo y podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos y mapa para encontrarlos.\n• Sin publicidad, sin tracking, sin cuenta.\n\nInstalación en Android:\n1. Toca el enlace para descargar el APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador te avisará de que el archivo \"podría dañar tu dispositivo\". Pulsa \"Conservar\" (o \"Descargar igualmente\").\n3. Abre el APK descargado. La primera vez Android te pedirá permiso para que tu navegador instale apps desde fuentes desconocidas — concédelo.\n4. Es posible que aparezca otro aviso de Google Play Protect tipo \"esta app no se ha verificado\" o \"puede ser peligrosa\". Pulsa \"Instalar de todos modos\" (o \"Más detalles\" → \"Instalar de todos modos\").\n5. Listo. Abre la app.\n\nPor qué salen esos avisos: Android marca como \"no verificada\" cualquier app que no venga de Google Play, aunque sea código abierto y auditable. Flavor News Hub es libre (AGPL-3.0), todo el código está en GitHub y no envía telemetría — los avisos son la política por defecto de Android, no un problema real de la app.\n\nCódigo abierto · AGPL-3.0';
+      'Ibaitik itsasora — Una app, todos los medios alternativos\n\nQué encontrarás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por fecha. Sin algoritmo.\n• Vídeos y canales de TV libres.\n• Radios en directo y podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos y mapa para encontrarlos.\n• Sin publicidad, sin tracking, sin cuenta.\n\nInstalación en Android:\n1. Toca el enlace para descargar el APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador te avisará de que el archivo \"podría dañar tu dispositivo\". Pulsa \"Conservar\" (o \"Descargar igualmente\").\n3. Abre el APK descargado. La primera vez Android te pedirá permiso para que tu navegador instale apps desde fuentes desconocidas — concédelo.\n4. Es posible que aparezca otro aviso de Google Play Protect tipo \"esta app no se ha verificado\" o \"puede ser peligrosa\". Pulsa \"Instalar de todos modos\" (o \"Más detalles\" → \"Instalar de todos modos\").\n5. Listo. Abre la app.\n\nPor qué salen esos avisos: Android marca como \"no verificada\" cualquier app que no venga de Google Play, aunque sea código abierto y auditable. Ibaitik itsasora es libre (AGPL-3.0), todo el código está en GitHub y no envía telemetría — los avisos son la política por defecto de Android, no un problema real de la app.\n\nCódigo abierto · AGPL-3.0';
 
   @override
   String get onboardingTerritoryTitle => 'De lo local a lo global';
@@ -529,7 +529,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsBackendUrlDescription =>
-      'Si cambias esto, la app consumirá los datos de otra instancia de Flavor News Hub.';
+      'Si cambias esto, la app consumirá los datos de otra instancia de Ibaitik itsasora.';
 
   @override
   String get settingsAbout => 'Acerca de';
@@ -603,7 +603,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settingsBackupImportInvalid =>
-      'El fichero no es una copia de seguridad válida de Flavor News Hub.';
+      'El fichero no es una copia de seguridad válida de Ibaitik itsasora.';
 
   @override
   String get settingsBackupImportError =>
@@ -709,7 +709,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get donationsIntro =>
-      'Flavor News Hub es libre y sin publicidad. Si te es útil, estas son las formas de sostenerlo.';
+      'Ibaitik itsasora es libre y sin publicidad. Si te es útil, estas son las formas de sostenerlo.';
 
   @override
   String get donationsKofi => 'Invita a un café puntual';
@@ -741,7 +741,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get donationsShareMessage =>
-      'Flavor News Hub: app de noticias federada, sin algoritmo ni publicidad.';
+      'Ibaitik itsasora: app de noticias federada, sin algoritmo ni publicidad.';
 
   @override
   String get donationsOtherWays => 'Otras formas de ayudar';
@@ -997,6 +997,13 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get aboutManifestoBody =>
       'Una herramienta sencilla para romper el circuito entre informarse y actuar. Sin algoritmo de engagement, sin tracking, sin publicidad. AGPL-3.0.';
+
+  @override
+  String get aboutNombreHeader => 'Por qué este nombre';
+
+  @override
+  String get aboutNombreBody =>
+      'Ibaitik itsasora: del río hasta el mar.\n\nEs un lema de solidaridad con Palestina, y lo llevamos a conciencia.\n\nEs también Euskal Herria, del Ebro al Cantábrico, la tierra desde la que hacemos esto.\n\nY es lo que cabe aquí: muchas voces y colectivos distintos, como afluentes que van a dar al mismo mar.';
 
   @override
   String get aboutRepository => 'Repositorio';

@@ -9,7 +9,7 @@ class AppLocalizationsCa extends AppLocalizations {
   AppLocalizationsCa([String locale = 'ca']) : super(locale);
 
   @override
-  String get appName => 'Flavor News Hub';
+  String get appName => 'Ibaitik itsasora';
 
   @override
   String get appTagline =>
@@ -489,7 +489,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get shareAppMessage =>
-      'Flavor News Hub — Una app, tots els mitjans alternatius\n\nQuè hi trobaràs:\n• Titulars de mitjans alternatius (es/eu/ca/gl), ordenats per data. Sense algorisme.\n• Vídeos i canals de TV lliures.\n• Ràdios en directe i podcasts.\n• Música lliure (Funkwhale, Audius, Jamendo, Archive.org).\n• Directori de col·lectius i mapa per trobar-los.\n• Sense publicitat, sense rastreig, sense compte.\n\nInstal·lació a Android:\n1. Toca l\\\'enllaç per baixar l\\\'APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador t\\\'avisarà que el fitxer \"pot danyar el teu dispositiu\". Pulsa \"Conserva\" (o \"Baixa igualment\").\n3. Obre l\\\'APK baixat. La primera vegada Android et demanarà permís perquè el teu navegador instal·li apps des de fonts desconegudes — concedeix-lo.\n4. És possible que aparegui un altre avís de Google Play Protect del tipus \"aquesta app no s\\\'ha verificat\" o \"pot ser perillosa\". Pulsa \"Instal·la igualment\" (o \"Més detalls\" → \"Instal·la igualment\").\n5. Llest. Obre l\\\'app.\n\nPer què surten aquests avisos: Android marca com a \"no verificada\" qualsevol app que no vingui de Google Play, encara que sigui codi obert i auditable. Flavor News Hub és lliure (AGPL-3.0), tot el codi és a GitHub i no envia telemetria — els avisos són la política per defecte d\\\'Android, no un problema real de l\\\'app.\n\nCodi obert · AGPL-3.0';
+      'Ibaitik itsasora — Una app, tots els mitjans alternatius\n\nQuè hi trobaràs:\n• Titulars de mitjans alternatius (es/eu/ca/gl), ordenats per data. Sense algorisme.\n• Vídeos i canals de TV lliures.\n• Ràdios en directe i podcasts.\n• Música lliure (Funkwhale, Audius, Jamendo, Archive.org).\n• Directori de col·lectius i mapa per trobar-los.\n• Sense publicitat, sense rastreig, sense compte.\n\nInstal·lació a Android:\n1. Toca l\\\'enllaç per baixar l\\\'APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador t\\\'avisarà que el fitxer \"pot danyar el teu dispositiu\". Pulsa \"Conserva\" (o \"Baixa igualment\").\n3. Obre l\\\'APK baixat. La primera vegada Android et demanarà permís perquè el teu navegador instal·li apps des de fonts desconegudes — concedeix-lo.\n4. És possible que aparegui un altre avís de Google Play Protect del tipus \"aquesta app no s\\\'ha verificat\" o \"pot ser perillosa\". Pulsa \"Instal·la igualment\" (o \"Més detalls\" → \"Instal·la igualment\").\n5. Llest. Obre l\\\'app.\n\nPer què surten aquests avisos: Android marca com a \"no verificada\" qualsevol app que no vingui de Google Play, encara que sigui codi obert i auditable. Ibaitik itsasora és lliure (AGPL-3.0), tot el codi és a GitHub i no envia telemetria — els avisos són la política per defecte d\\\'Android, no un problema real de l\\\'app.\n\nCodi obert · AGPL-3.0';
 
   @override
   String get onboardingTerritoryTitle => 'Del local al global';
@@ -532,7 +532,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get settingsBackendUrlDescription =>
-      'Si ho canvies, l\'app consumirà dades d\'una altra instància de Flavor News Hub.';
+      'Si ho canvies, l\'app consumirà dades d\'una altra instància d\'Ibaitik itsasora.';
 
   @override
   String get settingsAbout => 'Quant a';
@@ -606,7 +606,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get settingsBackupImportInvalid =>
-      'El fichero no es una copia de seguridad válida de Flavor News Hub.';
+      'El fichero no es una copia de seguridad válida de Ibaitik itsasora.';
 
   @override
   String get settingsBackupImportError =>
@@ -712,7 +712,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get donationsIntro =>
-      'Flavor News Hub és lliure i sense publicitat. Si et resulta útil, així és com el pots sostenir.';
+      'Ibaitik itsasora és lliure i sense publicitat. Si et resulta útil, així és com el pots sostenir.';
 
   @override
   String get donationsKofi => 'Convida\'ns a un cafè puntual';
@@ -744,7 +744,7 @@ class AppLocalizationsCa extends AppLocalizations {
 
   @override
   String get donationsShareMessage =>
-      'Flavor News Hub: app de notícies federada, sense algoritme ni publicitat.';
+      'Ibaitik itsasora: app de notícies federada, sense algoritme ni publicitat.';
 
   @override
   String get donationsOtherWays => 'Altres formes d\'ajudar';
@@ -1000,6 +1000,13 @@ class AppLocalizationsCa extends AppLocalizations {
   @override
   String get aboutManifestoBody =>
       'Una eina senzilla per trencar el cicle entre informar-se i actuar. Sense algorisme d\'engagement, sense tracking, sense publicitat. AGPL-3.0.';
+
+  @override
+  String get aboutNombreHeader => 'Per què aquest nom';
+
+  @override
+  String get aboutNombreBody =>
+      'Ibaitik itsasora: del riu fins al mar.\n\nÉs un lema de solidaritat amb Palestina, i el portem a consciència.\n\nÉs també Euskal Herria, de l’Ebre al Cantàbric, la terra des d’on fem això.\n\nI és el que hi cap aquí: moltes veus i col·lectius diferents, com afluents que van a parar al mateix mar.';
 
   @override
   String get aboutRepository => 'Repositori';

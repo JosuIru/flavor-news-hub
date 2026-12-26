@@ -61,6 +61,11 @@ class AboutScreen extends ConsumerWidget {
           ]),
 
           const SizedBox(height: 24),
+          _Seccion(titulo: textos.aboutNombreHeader, children: [
+            Text(textos.aboutNombreBody, style: Theme.of(context).textTheme.bodyLarge),
+          ]),
+
+          const SizedBox(height: 24),
           const _Seccion(titulo: 'Principios irrenunciables', children: [
             _PrincipioItem(texto: 'Sin algoritmo de engagement.'),
             _PrincipioItem(texto: 'Sin tracking, sin publicidad, sin telemetría.'),
@@ -124,7 +129,7 @@ class AboutScreen extends ConsumerWidget {
               icono: Icons.mail_outline,
               etiqueta: _emailContactoProyecto,
               url: 'mailto:$_emailContactoProyecto'
-                  '?subject=${Uri.encodeComponent('Flavor News Hub')}',
+                  '?subject=${Uri.encodeComponent('Ibaitik itsasora')}',
             ),
           ]),
 

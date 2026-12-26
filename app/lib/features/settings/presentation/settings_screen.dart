@@ -289,7 +289,7 @@ class SettingsScreen extends ConsumerWidget {
       await File(ruta).writeAsString(contenido);
       await Share.shareXFiles(
         [XFile(ruta, mimeType: 'application/json')],
-        subject: 'Flavor News Hub — copia de seguridad',
+        subject: 'Ibaitik itsasora — copia de seguridad',
       );
     } catch (_) {
       if (context.mounted) {

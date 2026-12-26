@@ -134,7 +134,7 @@ final class SettingsPage
         }
         ?>
         <div class="wrap">
-            <h1><?php esc_html_e('Ajustes · Flavor News Hub', 'flavor-news-hub'); ?></h1>
+            <h1><?php esc_html_e('Ajustes · Ibaitik itsasora', 'flavor-news-hub'); ?></h1>
             <form method="post" action="options.php">
                 <?php
                 settings_fields(self::GRUPO_OPCIONES);

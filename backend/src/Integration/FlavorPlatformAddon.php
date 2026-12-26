@@ -51,10 +51,10 @@ final class FlavorPlatformAddon
         $archivo = defined('FNH_PLUGIN_FILE') ? FNH_PLUGIN_FILE : __FILE__;
 
         \Flavor_Addon_Manager::register_addon(self::SLUG_ADDON, [
-            'name'              => __('Flavor News Hub', 'flavor-news-hub'),
+            'name'              => __('Ibaitik itsasora', 'flavor-news-hub'),
             'version'           => $version,
             'description'       => __(
-                'Agregador headless de medios alternativos, colectivos y radios libres. Proporciona la API REST y el backend para la app Flavor News Hub.',
+                'Agregador headless de medios alternativos, colectivos y radios libres. Proporciona la API REST y el backend para la app Ibaitik itsasora.',
                 'flavor-news-hub'
             ),
             'author'            => 'Josu Iru',
@@ -78,7 +78,7 @@ final class FlavorPlatformAddon
         if (function_exists('flavor_register_addon_updates')) {
             \flavor_register_addon_updates(self::SLUG_ADDON, $archivo, $version, [
                 'github_repo'    => 'JosuIru/flavor-news-hub',
-                'name'           => 'Flavor News Hub',
+                'name'           => 'Ibaitik itsasora',
                 'tested'         => '6.7',
                 'requires_php'   => '8.1',
                 'beta'           => false,

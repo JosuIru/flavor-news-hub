@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Widget "Buscar en Flavor News" estilo Google Quick Search Box: pill
+  Widget "Buscar en Ibaitik itsasora" estilo Google Quick Search Box: pill
   alargada con el icono de la app a la izquierda y el placeholder
   "Buscar medios y publicaciones" a la derecha. Al tocar abre la app
   en /search vía deep link `flavornews://search`.

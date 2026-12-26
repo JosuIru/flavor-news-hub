@@ -9,7 +9,7 @@ class AppLocalizationsEu extends AppLocalizations {
   AppLocalizationsEu([String locale = 'eu']) : super(locale);
 
   @override
-  String get appName => 'Flavor News Hub';
+  String get appName => 'Ibaitik itsasora';
 
   @override
   String get appTagline =>
@@ -490,7 +490,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get shareAppMessage =>
-      'Flavor News Hub — Aplikazio bakarra, hedabide alternatibo guztiak\n\nZer aurkituko duzu:\n• Hedabide alternatiboen titularrak (es/eu/ca/gl), datatik ordenatuak. Algoritmorik gabe.\n• Bideoak eta telebista kate libreak.\n• Irrati zuzena eta podcastak.\n• Musika librea (Funkwhale, Audius, Jamendo, Archive.org).\n• Antolatutako kolektiboen direktorioa eta mapa.\n• Iragarkirik gabe, jarraipenik gabe, konturik gabe.\n\nAndroid-en instalatzea:\n1. Sakatu esteka APK-a deskargatzeko:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. Nabigatzaileak abisatuko dizu fitxategiak \"zure gailua kalte dezakeela\". Sakatu \"Gorde\" (edo \"Deskargatu hala ere\").\n3. Ireki deskargatutako APK-a. Lehen aldiz, Androidek baimena eskatuko dizu zure nabigatzaileari iturri ezezagunetatik aplikazioak instalatzeko — eman baimena.\n4. Baliteke Google Play Protect-en beste abisu bat agertzea \"aplikazio hau ez da egiaztatu\" edo \"arriskutsua izan daiteke\" motakoa. Sakatu \"Instalatu hala ere\" (edo \"Xehetasun gehiago\" → \"Instalatu hala ere\").\n5. Listo. Ireki aplikazioa.\n\nZergatik agertzen dira abisu horiek: Androidek \"egiaztatu gabea\" gisa markatzen du Google Playtik datorrena ez den edozein aplikazio, kode irekikoa eta auditagarria izan arren. Flavor News Hub librea da (AGPL-3.0), kode guztia GitHub-en dago eta ez du telemetriarik bidaltzen — abisuak Androiden lehenetsitako politika dira, ez aplikazioaren benetako arazoa.\n\nKode irekia · AGPL-3.0';
+      'Ibaitik itsasora — Aplikazio bakarra, hedabide alternatibo guztiak\n\nZer aurkituko duzu:\n• Hedabide alternatiboen titularrak (es/eu/ca/gl), datatik ordenatuak. Algoritmorik gabe.\n• Bideoak eta telebista kate libreak.\n• Irrati zuzena eta podcastak.\n• Musika librea (Funkwhale, Audius, Jamendo, Archive.org).\n• Antolatutako kolektiboen direktorioa eta mapa.\n• Iragarkirik gabe, jarraipenik gabe, konturik gabe.\n\nAndroid-en instalatzea:\n1. Sakatu esteka APK-a deskargatzeko:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. Nabigatzaileak abisatuko dizu fitxategiak \"zure gailua kalte dezakeela\". Sakatu \"Gorde\" (edo \"Deskargatu hala ere\").\n3. Ireki deskargatutako APK-a. Lehen aldiz, Androidek baimena eskatuko dizu zure nabigatzaileari iturri ezezagunetatik aplikazioak instalatzeko — eman baimena.\n4. Baliteke Google Play Protect-en beste abisu bat agertzea \"aplikazio hau ez da egiaztatu\" edo \"arriskutsua izan daiteke\" motakoa. Sakatu \"Instalatu hala ere\" (edo \"Xehetasun gehiago\" → \"Instalatu hala ere\").\n5. Listo. Ireki aplikazioa.\n\nZergatik agertzen dira abisu horiek: Androidek \"egiaztatu gabea\" gisa markatzen du Google Playtik datorrena ez den edozein aplikazio, kode irekikoa eta auditagarria izan arren. Ibaitik itsasora librea da (AGPL-3.0), kode guztia GitHub-en dago eta ez du telemetriarik bidaltzen — abisuak Androiden lehenetsitako politika dira, ez aplikazioaren benetako arazoa.\n\nKode irekia · AGPL-3.0';
 
   @override
   String get onboardingTerritoryTitle => 'Lokaletik globalera';
@@ -533,7 +533,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get settingsBackendUrlDescription =>
-      'Hau aldatuz gero, aplikazioak beste Flavor News Hub instantzia batetik jasoko ditu datuak.';
+      'Hau aldatuz gero, aplikazioak beste Ibaitik itsasora instantzia batetik jasoko ditu datuak.';
 
   @override
   String get settingsAbout => 'Honi buruz';
@@ -607,7 +607,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get settingsBackupImportInvalid =>
-      'El fichero no es una copia de seguridad válida de Flavor News Hub.';
+      'El fichero no es una copia de seguridad válida de Ibaitik itsasora.';
 
   @override
   String get settingsBackupImportError =>
@@ -713,7 +713,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get donationsIntro =>
-      'Flavor News Hub librea eta publizitaterik gabea da. Baliagarria bazaizu, horra hor bizirik eusteko moduak.';
+      'Ibaitik itsasora librea eta publizitaterik gabea da. Baliagarria bazaizu, horra hor bizirik eusteko moduak.';
 
   @override
   String get donationsKofi => 'Gonbidatu kafe bat';
@@ -745,7 +745,7 @@ class AppLocalizationsEu extends AppLocalizations {
 
   @override
   String get donationsShareMessage =>
-      'Flavor News Hub: albiste-app federatua, algoritmorik gabe, publizitaterik gabe.';
+      'Ibaitik itsasora: albiste-app federatua, algoritmorik gabe, publizitaterik gabe.';
 
   @override
   String get donationsOtherWays => 'Laguntzeko beste era batzuk';
@@ -1002,6 +1002,13 @@ class AppLocalizationsEu extends AppLocalizations {
   @override
   String get aboutManifestoBody =>
       'Informatzea eta ekitea arteko zirkuitua haustera bideratutako tresna sinple bat. Engagement algoritmorik gabe, tracking gabe, publizitaterik gabe. AGPL-3.0.';
+
+  @override
+  String get aboutNombreHeader => 'Zergatik izen hau';
+
+  @override
+  String get aboutNombreBody =>
+      'Ibaitik itsasora.\n\nPalestinarekiko elkartasun-lema da, eta jakitun hartu dugu.\n\nEuskal Herria ere bada, Ebrotik Kantauri itsasora, hau egiten dugun lurra.\n\nEta hemen sartzen dena da: ahots eta kolektibo asko eta desberdinak, itsaso berera doazen ibaiadarrak bezala.';
 
   @override
   String get aboutRepository => 'Biltegia';

@@ -222,7 +222,7 @@ class ReproductorEpisodioNotifier extends StateNotifier<EstadoReproductorEpisodi
           tag: MediaItem(
             id: '${episodio.id}',
             title: episodio.title,
-            album: episodio.source?.name ?? 'Flavor News Hub',
+            album: episodio.source?.name ?? 'Ibaitik itsasora',
             artist: episodio.source?.name,
             artUri: episodio.mediaUrl.isNotEmpty ? Uri.tryParse(episodio.mediaUrl) : null,
           ),

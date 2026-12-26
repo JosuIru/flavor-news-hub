@@ -176,7 +176,7 @@ final class WeeklyReport
         $lineasInforme[] = '';
         $lineasInforme[] = sprintf(
             /* translators: %s nombre del sitio */
-            __('— Flavor News Hub @ %s', 'flavor-news-hub'),
+            __('— Ibaitik itsasora @ %s', 'flavor-news-hub'),
             (string) get_bloginfo('name')
         );
 

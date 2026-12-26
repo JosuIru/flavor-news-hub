@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="widget_titulares_cabecera">Titularrak</string>
-    <string name="widget_titulares_descripcion">Flavor News Hub-eko azken titularrak</string>
+    <string name="widget_titulares_descripcion">Ibaitik itsasora aplikazioko azken titularrak</string>
     <string name="widget_titulares_vacio">Oraindik titularrik ez. Sakatu ↻ kargatzeko edo ireki aplikazioa.</string>
     <string name="widget_titulares_actualizando">Eguneratzen…</string>
     <string name="widget_titulares_error">Ezin izan da eguneratu (%1$s)</string>
@@ -23,7 +23,7 @@
     <string name="widget_favoritos_cabecera">Nire irratiak</string>
     <string name="widget_favoritos_vacio">Markatu irratiak ❤ batekin aplikazioan hemen agertzeko.</string>
 
-    <string name="widget_buscador_descripcion">Bilatu Flavor News-en</string>
+    <string name="widget_buscador_descripcion">Bilatu Ibaitik itsasora aplikazioan</string>
     <string name="widget_buscador_hint">Bilatu hedabideak eta argitalpenak</string>
 
     <string name="widget_sintonizador_cabecera">FLAVOR RADIO</string>
@@ -53,7 +53,7 @@
     <string name="widget_preview_favorito_4">Radio Bronka</string>
 
     <string name="widget_videos_cabecera">Bideoak</string>
-    <string name="widget_videos_descripcion">Flavor News Hub-eko azken bideoak</string>
+    <string name="widget_videos_descripcion">Ibaitik itsasora aplikazioko azken bideoak</string>
     <string name="widget_videos_vacio">Oraindik bideorik ez. Sakatu ↻ kargatzeko edo ireki aplikazioa.</string>
     <string name="widget_podcasts_cabecera">Podcastak</string>
     <string name="widget_podcasts_descripcion">Podcasten azken atalak</string>

@@ -102,7 +102,7 @@ class FuentesPersonalesNotifier extends StateNotifier<List<FuentePersonal>> {
     builder.processing('xml', 'version="1.0" encoding="UTF-8"');
     builder.element('opml', attributes: {'version': '2.0'}, nest: () {
       builder.element('head', nest: () {
-        builder.element('title', nest: 'Flavor News Hub - Mis medios');
+        builder.element('title', nest: 'Ibaitik itsasora - Mis medios');
       });
       builder.element('body', nest: () {
         for (final fuente in state) {

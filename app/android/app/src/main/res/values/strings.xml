@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="widget_titulares_cabecera">Titulares</string>
-    <string name="widget_titulares_descripcion">Últimos titulares de Flavor News Hub</string>
+    <string name="widget_titulares_descripcion">Últimos titulares de Ibaitik itsasora</string>
     <string name="widget_titulares_vacio">Sin titulares todavía. Toca ↻ para cargar o abre la app.</string>
     <string name="widget_titulares_actualizando">Actualizando…</string>
     <string name="widget_titulares_error">No se pudo actualizar (%1$s)</string>
@@ -23,7 +23,7 @@
     <string name="widget_favoritos_cabecera">Mis radios</string>
     <string name="widget_favoritos_vacio">Marca radios con ❤ en la app para que aparezcan aquí.</string>
 
-    <string name="widget_buscador_descripcion">Buscar en Flavor News</string>
+    <string name="widget_buscador_descripcion">Buscar en Ibaitik itsasora</string>
     <string name="widget_buscador_hint">Buscar medios y publicaciones</string>
 
     <string name="widget_sintonizador_cabecera">FLAVOR RADIO</string>
@@ -39,7 +39,7 @@
     <!-- RadioService: notificación que se muestra mientras el servicio
          nativo de radio reproduce un stream desde el widget Sintonizador. -->
     <string name="radio_service_cargando">Cargando emisora…</string>
-    <string name="radio_service_subtitulo">Flavor News Hub · Radios libres</string>
+    <string name="radio_service_subtitulo">Ibaitik itsasora · Radios libres</string>
     <string name="radio_service_parar">Parar</string>
 
     <!-- Textos de demostración usados únicamente en los previewLayouts
@@ -61,7 +61,7 @@
     <string name="widget_preview_favorito_4">Radio Bronka</string>
 
     <string name="widget_videos_cabecera">Vídeos</string>
-    <string name="widget_videos_descripcion">Últimos vídeos de Flavor News Hub</string>
+    <string name="widget_videos_descripcion">Últimos vídeos de Ibaitik itsasora</string>
     <string name="widget_videos_vacio">Sin vídeos todavía. Toca ↻ para cargar o abre la app.</string>
     <string name="widget_podcasts_cabecera">Podcasts</string>
     <string name="widget_podcasts_descripcion">Últimos episodios de podcast</string>

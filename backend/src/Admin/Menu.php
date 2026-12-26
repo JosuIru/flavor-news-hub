@@ -39,8 +39,8 @@ final class Menu
     public static function registrar(): void
     {
         add_menu_page(
-            __('Flavor News Hub', 'flavor-news-hub'),
-            __('Flavor News Hub', 'flavor-news-hub'),
+            __('Ibaitik itsasora', 'flavor-news-hub'),
+            __('Ibaitik itsasora', 'flavor-news-hub'),
             'edit_posts',
             self::SLUG_MENU,
             [SistemaPage::class, 'render'],
