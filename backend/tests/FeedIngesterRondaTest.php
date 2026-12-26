@@ -399,7 +399,9 @@ final class FeedIngesterRondaTest extends WP_UnitTestCase
         $this->assertSame([], $resumen['errors'], 'Un 304 cierra como success, no como error.');
 
         $contadorPosterior = get_post_meta($idFuente, FeedIngester::META_ERRORES_CONSECUTIVOS, true);
-        $this->assertSame('', $contadorPosterior, 'El 304 debe haber borrado el contador de errores previo.');
+        // El meta está registrado con `default => 0`, así que una vez
+        // borrado WordPress devuelve 0 y no cadena vacía.
+        $this->assertSame(0, (int) $contadorPosterior, 'El 304 debe haber borrado el contador de errores previo.');
     }
 
     public function test_cap_default_50_recorta_a_los_50_items_mas_recientes(): void
