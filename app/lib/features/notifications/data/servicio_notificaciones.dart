@@ -164,7 +164,7 @@ Future<void> _asegurarInicializado() async {
   const canal = AndroidNotificationChannel(
     _canalAndroidId,
     _canalAndroidNombre,
-    description: 'Avisos de nuevos titulares en Ibaitik itsasora',
+    description: 'Avisos de nuevos titulares en Errekatik itsasora',
     importance: Importance.high,
   );
   await _plugin
@@ -221,7 +221,7 @@ Future<void> _mostrarNotificacionContenidoNuevo({
   const androidDetalle = AndroidNotificationDetails(
     _canalAndroidId,
     _canalAndroidNombre,
-    channelDescription: 'Avisos de nuevo contenido en Ibaitik itsasora',
+    channelDescription: 'Avisos de nuevo contenido en Errekatik itsasora',
     importance: Importance.high,
     priority: Priority.high,
   );

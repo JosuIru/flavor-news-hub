@@ -1,12 +1,12 @@
 <?php
 /**
- * Plugin Name:       Ibaitik itsasora
+ * Plugin Name:       Errekatik itsasora
  * Plugin URI:        https://github.com/JosuIru/flavor-news-hub
  * Description:       Backend headless para agregar medios alternativos y listar colectivos organizados. CPTs, ingesta RSS, REST pública y admin de verificación. Complementario a Flavor Platform.
  * Version:           0.16.25
  * Requires at least: 6.4
  * Requires PHP:      8.1
- * Author:            Ibaitik itsasora contributors
+ * Author:            Errekatik itsasora contributors
  * License:           AGPL-3.0-or-later
  * License URI:       https://www.gnu.org/licenses/agpl-3.0.html
  * Text Domain:       flavor-news-hub

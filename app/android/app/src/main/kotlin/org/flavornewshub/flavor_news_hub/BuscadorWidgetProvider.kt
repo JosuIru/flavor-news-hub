@@ -9,7 +9,7 @@ import android.net.Uri
 import android.widget.RemoteViews
 
 /**
- * Widget "Buscar en Ibaitik itsasora" — pill estilo Google Quick Search Box
+ * Widget "Buscar en Errekatik itsasora" — pill estilo Google Quick Search Box
  * con el icono de la app a la izquierda y el placeholder a la derecha.
  *
  * No tiene estado dinámico: al tocar abre la app en `/search` vía deep

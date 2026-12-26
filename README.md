@@ -1,16 +1,16 @@
-# Ibaitik itsasora · Albisteak
+# Errekatik itsasora · Albisteak
 
 Una herramienta sencilla para romper el circuito entre **informarse** y **actuar**.
 
 ## Por qué este nombre
 
-**Ibaitik itsasora**: del río hasta el mar. **Albisteak**: noticias.
+**Errekatik itsasora**: del arroyo hasta el mar. **Albisteak**: noticias.
 
-Es un lema de solidaridad con Palestina, y lo llevamos a conciencia.
+Es un guiño a «del río hasta el mar», lema de solidaridad con Palestina, y lo llevamos a conciencia.
 
-Es también Euskal Herria, del Ebro al Cantábrico, la tierra desde la que hacemos esto.
+Está en euskera porque lo hacemos desde Euskal Herria.
 
-Y es lo que cabe aquí: muchas voces y colectivos distintos, como afluentes que van a dar al mismo mar.
+Y es lo que cabe aquí: muchas voces y colectivos distintos, como arroyos que van a dar al mismo mar.
 
 > Antes se llamaba «Flavor News Hub». Los identificadores técnicos (paquete Android, repositorio, `flavornews://`, `flavor-news/v1`, shortcodes) conservan el nombre antiguo para no romper actualizaciones ni integraciones.
 
@@ -20,7 +20,7 @@ Hoy la gente se informa a través de plataformas diseñadas para capturar su ate
 
 Mientras tanto, medios alternativos y colectivos organizados hacen un trabajo enorme sobre esos mismos problemas — pero son invisibles para quien no los busca activamente.
 
-**Ibaitik itsasora** hace una sola cosa bien: después de enterarte de algo, te ofrece un camino concreto hacia quien ya está organizándose sobre ello.
+**Errekatik itsasora** hace una sola cosa bien: después de enterarte de algo, te ofrece un camino concreto hacia quien ya está organizándose sobre ello.
 
 No es una red social. No es una plataforma de organización interna. No es un sustituto de los medios ni de los colectivos. Es una **puerta de entrada común** entre informarse y actuar.
 
@@ -117,9 +117,9 @@ Namespace `flavor-news/v1`:
 Este proyecto es **complementario** pero **independiente** de [Flavor Platform](https://github.com/JosuIru/wp-flavor-platform):
 
 - **Flavor Platform** sirve a colectivos ya organizados que necesitan herramientas para su funcionamiento interno (asambleas, economía, web, comunicación).
-- **Ibaitik itsasora** sirve al **paso anterior**: que la gente se entere de qué pasa vía medios no corporativos y descubra qué colectivos existen sobre lo que le preocupa.
+- **Errekatik itsasora** sirve al **paso anterior**: que la gente se entere de qué pasa vía medios no corporativos y descubra qué colectivos existen sobre lo que le preocupa.
 
-Cuando un colectivo listado aquí tiene instancia Flavor, enlazamos a ella. Si Flavor Platform está activo en el mismo WordPress, Ibaitik itsasora aparece como addon en su dashboard unificado.
+Cuando un colectivo listado aquí tiene instancia Flavor, enlazamos a ella. Si Flavor Platform está activo en el mismo WordPress, Errekatik itsasora aparece como addon en su dashboard unificado.
 
 ## Ciclo de actualización
 

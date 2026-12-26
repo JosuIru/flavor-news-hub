@@ -49,7 +49,7 @@ void main() {
 
       final texto = informe!.comoTextoCompartible(version: '0.16.9', plataforma: 'android');
 
-      expect(texto, contains('Ibaitik itsasora'));
+      expect(texto, contains('Errekatik itsasora'));
       expect(texto, contains('0.16.9'));
       expect(texto, contains('android'));
       expect(texto, contains('fallo de red'));

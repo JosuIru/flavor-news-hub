@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="widget_titulares_cabecera">Headlines</string>
-    <string name="widget_titulares_descripcion">Latest headlines from Ibaitik itsasora</string>
+    <string name="widget_titulares_descripcion">Latest headlines from Errekatik itsasora</string>
     <string name="widget_titulares_vacio">No headlines yet. Tap ↻ to load or open the app.</string>
     <string name="widget_titulares_actualizando">Updating…</string>
     <string name="widget_titulares_error">Update failed (%1$s)</string>
@@ -23,7 +23,7 @@
     <string name="widget_favoritos_cabecera">My radios</string>
     <string name="widget_favoritos_vacio">Mark radios with ❤ in the app to see them here.</string>
 
-    <string name="widget_buscador_descripcion">Search Ibaitik itsasora</string>
+    <string name="widget_buscador_descripcion">Search Errekatik itsasora</string>
     <string name="widget_buscador_hint">Search media and publications</string>
 
     <string name="widget_sintonizador_cabecera">FLAVOR RADIO</string>
@@ -53,7 +53,7 @@
     <string name="widget_preview_favorito_4">Radio Bronka</string>
 
     <string name="widget_videos_cabecera">Videos</string>
-    <string name="widget_videos_descripcion">Latest videos from Ibaitik itsasora</string>
+    <string name="widget_videos_descripcion">Latest videos from Errekatik itsasora</string>
     <string name="widget_videos_vacio">No videos yet. Tap ↻ to load or open the app.</string>
     <string name="widget_podcasts_cabecera">Podcasts</string>
     <string name="widget_podcasts_descripcion">Latest podcast episodes</string>

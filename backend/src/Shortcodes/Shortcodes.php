@@ -128,7 +128,7 @@ final class Shortcodes
 
     /**
      * URL de donación del proyecto. Editable desde Ajustes →
-     * Ibaitik itsasora. Fallback al PayPal del proyecto si quedó vacío.
+     * Errekatik itsasora. Fallback al PayPal del proyecto si quedó vacío.
      */
     private static function urlDonaciones(): string
     {
@@ -174,7 +174,7 @@ final class Shortcodes
     <div class="fnh-dona-dialog" role="document">
         <button class="fnh-dona-cerrar" type="button" aria-label="<?php esc_attr_e('Cerrar', 'flavor-news-hub'); ?>" data-fnh-close-dona>×</button>
         <h2 id="fnh-dona-modal-titulo">♥ <?php esc_html_e('Apoya el proyecto', 'flavor-news-hub'); ?></h2>
-        <p class="fnh-dona-intro"><?php esc_html_e('Ibaitik itsasora es libre y sin publicidad. Si te resulta útil, así puedes sostenerlo.', 'flavor-news-hub'); ?></p>
+        <p class="fnh-dona-intro"><?php esc_html_e('Errekatik itsasora es libre y sin publicidad. Si te resulta útil, así puedes sostenerlo.', 'flavor-news-hub'); ?></p>
 
         <a class="fnh-dona-tarjeta fnh-dona-tarjeta--kofi" href="<?php echo esc_url(self::KOFI_URL); ?>" target="_blank" rel="noopener">
             <span class="fnh-dona-tarjeta-icono" aria-hidden="true">☕</span>
@@ -218,9 +218,9 @@ final class Shortcodes
             <h3><?php esc_html_e('Comparte el proyecto', 'flavor-news-hub'); ?></h3>
             <p><?php esc_html_e('Recomendárselo a alguien también es ayudar — crecemos por humanos, no por algoritmo.', 'flavor-news-hub'); ?></p>
             <div class="fnh-dona-compartir-acciones">
-                <a href="<?php echo esc_url('https://t.me/share/url?url=' . rawurlencode(self::REPO_URL) . '&text=' . rawurlencode(__('Ibaitik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub'))); ?>" target="_blank" rel="noopener">Telegram</a>
-                <a href="<?php echo esc_url('https://wa.me/?text=' . rawurlencode(__('Ibaitik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub') . ' ' . self::REPO_URL)); ?>" target="_blank" rel="noopener">WhatsApp</a>
-                <a href="<?php echo esc_url('https://mastodonshare.com/?text=' . rawurlencode(__('Ibaitik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub')) . '&url=' . rawurlencode(self::REPO_URL)); ?>" target="_blank" rel="noopener">Mastodon</a>
+                <a href="<?php echo esc_url('https://t.me/share/url?url=' . rawurlencode(self::REPO_URL) . '&text=' . rawurlencode(__('Errekatik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub'))); ?>" target="_blank" rel="noopener">Telegram</a>
+                <a href="<?php echo esc_url('https://wa.me/?text=' . rawurlencode(__('Errekatik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub') . ' ' . self::REPO_URL)); ?>" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="<?php echo esc_url('https://mastodonshare.com/?text=' . rawurlencode(__('Errekatik itsasora: app de noticias federada, sin algoritmo ni publicidad.', 'flavor-news-hub')) . '&url=' . rawurlencode(self::REPO_URL)); ?>" target="_blank" rel="noopener">Mastodon</a>
             </div>
         </div>
 
@@ -2899,17 +2899,17 @@ JS;
         ob_start();
         ?><div class="fnh-sobre">
             <section class="fnh-sobre-hero">
-                <p><strong>Ibaitik itsasora · Albisteak</strong></p>
+                <p><strong>Errekatik itsasora · Albisteak</strong></p>
                 <h2><?php esc_html_e('Puerta de entrada común', 'flavor-news-hub'); ?></h2>
-                <p><?php esc_html_e('Ibaitik itsasora es un agregador de medios alternativos y un directorio de colectivos organizados. Dos cosas que suelen vivir en pestañas distintas del navegador y que aquí conviven en la misma app: informarte y actuar.', 'flavor-news-hub'); ?></p>
+                <p><?php esc_html_e('Errekatik itsasora es un agregador de medios alternativos y un directorio de colectivos organizados. Dos cosas que suelen vivir en pestañas distintas del navegador y que aquí conviven en la misma app: informarte y actuar.', 'flavor-news-hub'); ?></p>
             </section>
 
             <section class="fnh-sobre-bloque">
                 <h3><?php esc_html_e('Por qué este nombre', 'flavor-news-hub'); ?></h3>
-                <p><?php esc_html_e('Ibaitik itsasora: del río hasta el mar.', 'flavor-news-hub'); ?></p>
-                <p><?php esc_html_e('Es un lema de solidaridad con Palestina, y lo llevamos a conciencia.', 'flavor-news-hub'); ?></p>
-                <p><?php esc_html_e('Es también Euskal Herria, del Ebro al Cantábrico, la tierra desde la que hacemos esto.', 'flavor-news-hub'); ?></p>
-                <p><?php esc_html_e('Y es lo que cabe aquí: muchas voces y colectivos distintos, como afluentes que van a dar al mismo mar.', 'flavor-news-hub'); ?></p>
+                <p><?php esc_html_e('Errekatik itsasora: del arroyo hasta el mar.', 'flavor-news-hub'); ?></p>
+                <p><?php esc_html_e('Es un guiño a «del río hasta el mar», lema de solidaridad con Palestina, y lo llevamos a conciencia.', 'flavor-news-hub'); ?></p>
+                <p><?php esc_html_e('Está en euskera porque lo hacemos desde Euskal Herria.', 'flavor-news-hub'); ?></p>
+                <p><?php esc_html_e('Y es lo que cabe aquí: muchas voces y colectivos distintos, como arroyos que van a dar al mismo mar.', 'flavor-news-hub'); ?></p>
             </section>
 
             <section class="fnh-sobre-bloque">
@@ -2950,7 +2950,7 @@ JS;
                     </li>
                     <li>
                         <strong><?php esc_html_e('Revisa el catálogo bundleado.', 'flavor-news-hub'); ?></strong><br>
-                        <?php esc_html_e('Viene con medios y colectivos curados para el contexto hispano/euskaldun/catalán. Desde Ibaitik itsasora → Catálogo puedes desactivar lo que no te sirva y añadir lo tuyo desde Medios → Añadir.', 'flavor-news-hub'); ?>
+                        <?php esc_html_e('Viene con medios y colectivos curados para el contexto hispano/euskaldun/catalán. Desde Errekatik itsasora → Catálogo puedes desactivar lo que no te sirva y añadir lo tuyo desde Medios → Añadir.', 'flavor-news-hub'); ?>
                     </li>
                     <li>
                         <strong><?php esc_html_e('Apunta tu app a la instancia nueva.', 'flavor-news-hub'); ?></strong><br>

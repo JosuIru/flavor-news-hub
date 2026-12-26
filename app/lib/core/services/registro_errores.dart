@@ -51,7 +51,7 @@ class InformeError {
   /// datos personales: solo versión, plataforma y la traza del fallo.
   String comoTextoCompartible({required String version, required String plataforma}) {
     return '''
-Informe de error · Ibaitik itsasora
+Informe de error · Errekatik itsasora
 Versión: $version
 Plataforma: $plataforma
 Fecha: $fechaIso

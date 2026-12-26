@@ -80,7 +80,7 @@ final class SubmitNotifier
         $cuerpoLineas[] = '';
         $cuerpoLineas[] = sprintf(
             /* translators: %s nombre del sitio */
-            __('— Ibaitik itsasora @ %s', 'flavor-news-hub'),
+            __('— Errekatik itsasora @ %s', 'flavor-news-hub'),
             $nombreSitio
         );
 

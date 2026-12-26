@@ -1,6 +1,6 @@
 # flavor-news-hub · backend
 
-Plugin de WordPress que actúa como backend headless para [Ibaitik itsasora](../README.md). Expone CPTs, taxonomía, ingesta de feeds, directorio de radios, API REST pública, shortcodes y admin de verificación.
+Plugin de WordPress que actúa como backend headless para [Errekatik itsasora](../README.md). Expone CPTs, taxonomía, ingesta de feeds, directorio de radios, API REST pública, shortcodes y admin de verificación.
 
 Este documento es la guía técnica del plugin; la visión del proyecto está en [`../README.md`](../README.md) y los principios irrenunciables en [`../MANIFESTO.md`](../MANIFESTO.md).
 
@@ -188,7 +188,7 @@ POST: se aplica el CORS por defecto de WordPress (refleja `Origin`) **pero** la 
 
 ## Admin
 
-Menú superior **Ibaitik itsasora** con submenús: *Resumen*, *Medios*, *Noticias*, *Colectivos*, *Temáticas*, *Log de ingesta* y *Ajustes*.
+Menú superior **Errekatik itsasora** con submenús: *Resumen*, *Medios*, *Noticias*, *Colectivos*, *Temáticas*, *Log de ingesta* y *Ajustes*.
 
 ### Pantallas propias
 

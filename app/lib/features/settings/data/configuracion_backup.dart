@@ -79,7 +79,7 @@ class ConfiguracionBackup {
   ) async {
     if (datos['app'] != _marcaApp || datos['prefs'] is! Map) {
       throw const FormatException(
-        'El fichero no parece una copia de seguridad de Ibaitik itsasora.',
+        'El fichero no parece una copia de seguridad de Errekatik itsasora.',
       );
     }
     final prefsMap = (datos['prefs'] as Map);

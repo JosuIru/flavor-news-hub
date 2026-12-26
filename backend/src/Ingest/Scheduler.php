@@ -40,7 +40,7 @@ final class Scheduler
             'interval' => $minutosConfigurados * MINUTE_IN_SECONDS,
             'display'  => sprintf(
                 /* translators: %d es el intervalo en minutos */
-                __('Cada %d minutos (Ibaitik itsasora)', 'flavor-news-hub'),
+                __('Cada %d minutos (Errekatik itsasora)', 'flavor-news-hub'),
                 $minutosConfigurados
             ),
         ];

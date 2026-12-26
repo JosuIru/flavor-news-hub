@@ -129,7 +129,7 @@ class AboutScreen extends ConsumerWidget {
               icono: Icons.mail_outline,
               etiqueta: _emailContactoProyecto,
               url: 'mailto:$_emailContactoProyecto'
-                  '?subject=${Uri.encodeComponent('Ibaitik itsasora')}',
+                  '?subject=${Uri.encodeComponent('Errekatik itsasora')}',
             ),
           ]),
 

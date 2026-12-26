@@ -9,7 +9,7 @@ class AppLocalizationsGl extends AppLocalizations {
   AppLocalizationsGl([String locale = 'gl']) : super(locale);
 
   @override
-  String get appName => 'Ibaitik itsasora';
+  String get appName => 'Errekatik itsasora';
 
   @override
   String get appTagline => 'Medios alternativos e colectivos que se organizan';
@@ -484,7 +484,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get shareAppMessage =>
-      'Ibaitik itsasora — Unha app, todos os medios alternativos\n\nQue atoparás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por data. Sen algoritmo.\n• Vídeos e canles de TV libres.\n• Radios en directo e podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos e mapa para atopalos.\n• Sen publicidade, sen seguimento, sen conta.\n\nInstalación en Android:\n1. Toca a ligazón para descargar o APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. O navegador avisarate de que o ficheiro \"podería danar o teu dispositivo\". Preme \"Conservar\" (ou \"Descargar igualmente\").\n3. Abre o APK descargado. A primeira vez Android pedirache permiso para que o teu navegador instale apps desde fontes descoñecidas — concédeo.\n4. É posible que apareza outro aviso de Google Play Protect do tipo \"esta app non se verificou\" ou \"pode ser perigosa\". Preme \"Instalar igualmente\" (ou \"Máis detalles\" → \"Instalar igualmente\").\n5. Listo. Abre a app.\n\nPor que aparecen eses avisos: Android marca como \"non verificada\" calquera app que non veña de Google Play, aínda que sexa código aberto e auditable. Ibaitik itsasora é libre (AGPL-3.0), todo o código está en GitHub e non envía telemetría — os avisos son a política predeterminada de Android, non un problema real da app.\n\nCódigo aberto · AGPL-3.0';
+      'Errekatik itsasora — Unha app, todos os medios alternativos\n\nQue atoparás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por data. Sen algoritmo.\n• Vídeos e canles de TV libres.\n• Radios en directo e podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos e mapa para atopalos.\n• Sen publicidade, sen seguimento, sen conta.\n\nInstalación en Android:\n1. Toca a ligazón para descargar o APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. O navegador avisarate de que o ficheiro \"podería danar o teu dispositivo\". Preme \"Conservar\" (ou \"Descargar igualmente\").\n3. Abre o APK descargado. A primeira vez Android pedirache permiso para que o teu navegador instale apps desde fontes descoñecidas — concédeo.\n4. É posible que apareza outro aviso de Google Play Protect do tipo \"esta app non se verificou\" ou \"pode ser perigosa\". Preme \"Instalar igualmente\" (ou \"Máis detalles\" → \"Instalar igualmente\").\n5. Listo. Abre a app.\n\nPor que aparecen eses avisos: Android marca como \"non verificada\" calquera app que non veña de Google Play, aínda que sexa código aberto e auditable. Errekatik itsasora é libre (AGPL-3.0), todo o código está en GitHub e non envía telemetría — os avisos son a política predeterminada de Android, non un problema real da app.\n\nCódigo aberto · AGPL-3.0';
 
   @override
   String get onboardingTerritoryTitle => 'Do local ao global';
@@ -526,7 +526,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get settingsBackendUrlDescription =>
-      'Se o cambias, a app consumirá os datos doutra instancia de Ibaitik itsasora.';
+      'Se o cambias, a app consumirá os datos doutra instancia de Errekatik itsasora.';
 
   @override
   String get settingsAbout => 'Acerca de';
@@ -599,7 +599,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get settingsBackupImportInvalid =>
-      'El fichero no es una copia de seguridad válida de Ibaitik itsasora.';
+      'El fichero no es una copia de seguridad válida de Errekatik itsasora.';
 
   @override
   String get settingsBackupImportError =>
@@ -705,7 +705,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get donationsIntro =>
-      'Ibaitik itsasora é libre e sen publicidade. Se che é útil, estas son as formas de sostelo.';
+      'Errekatik itsasora é libre e sen publicidade. Se che é útil, estas son as formas de sostelo.';
 
   @override
   String get donationsKofi => 'Convida a un café puntual';
@@ -737,7 +737,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get donationsShareMessage =>
-      'Ibaitik itsasora: app de novas federada, sen algoritmo nin publicidade.';
+      'Errekatik itsasora: app de novas federada, sen algoritmo nin publicidade.';
 
   @override
   String get donationsOtherWays => 'Outras formas de axudar';
@@ -1014,7 +1014,7 @@ class AppLocalizationsGl extends AppLocalizations {
 
   @override
   String get aboutNombreBody =>
-      'Ibaitik itsasora: do río ata o mar.\n\nÉ un lema de solidariedade con Palestina, e levámolo a conciencia.\n\nÉ tamén Euskal Herria, do Ebro ao Cantábrico, a terra desde a que facemos isto.\n\nE é o que cabe aquí: moitas voces e colectivos distintos, como afluentes que van dar ao mesmo mar.';
+      'Errekatik itsasora: do regato ata o mar.\n\nÉ unha chiscadela a «do río ata o mar», lema de solidariedade con Palestina, e levámolo a conciencia.\n\nEstá en éuscaro porque o facemos desde Euskal Herria.\n\nE é o que cabe aquí: moitas voces e colectivos distintos, como regatos que van dar ao mesmo mar.';
 
   @override
   String get aboutRepository => 'Repositorio';
