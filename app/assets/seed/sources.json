@@ -1065,7 +1065,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7137,
@@ -1080,7 +1081,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7139,
@@ -1095,7 +1097,8 @@
     ],
     "topics": [
       "tecnologia-soberana"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7141,
@@ -1125,7 +1128,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7144,
@@ -1140,7 +1144,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7145,
@@ -1156,7 +1161,8 @@
     "topics": [
       "educacion"
     ],
-    "support_url": "https://donorbox.org/swtg"
+    "support_url": "https://donorbox.org/swtg",
+    "active": false
   },
   {
     "id": 7146,
@@ -1172,7 +1178,8 @@
     "topics": [
       "educacion"
     ],
-    "support_url": "https://www.patreon.com/pbsspacetime"
+    "support_url": "https://www.patreon.com/pbsspacetime",
+    "active": false
   },
   {
     "id": 7148,
@@ -1238,7 +1245,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7152,
@@ -1272,7 +1280,8 @@
     "topics": [
       "educacion"
     ],
-    "support_url": "https://www.patreon.com/teded"
+    "support_url": "https://www.patreon.com/teded",
+    "active": false
   },
   {
     "id": 7154,
@@ -1287,7 +1296,8 @@
     ],
     "topics": [
       "educacion"
-    ]
+    ],
+    "active": false
   },
   {
     "id": 7156,
