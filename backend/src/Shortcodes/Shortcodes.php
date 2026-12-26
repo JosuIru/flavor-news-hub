@@ -2899,6 +2899,7 @@ JS;
         ob_start();
         ?><div class="fnh-sobre">
             <section class="fnh-sobre-hero">
+                <p><strong>Ibaitik itsasora · Albisteak</strong></p>
                 <h2><?php esc_html_e('Puerta de entrada común', 'flavor-news-hub'); ?></h2>
                 <p><?php esc_html_e('Ibaitik itsasora es un agregador de medios alternativos y un directorio de colectivos organizados. Dos cosas que suelen vivir en pestañas distintas del navegador y que aquí conviven en la misma app: informarte y actuar.', 'flavor-news-hub'); ?></p>
             </section>

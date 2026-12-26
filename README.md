@@ -1,10 +1,10 @@
-# Ibaitik itsasora
+# Ibaitik itsasora · Albisteak
 
 Una herramienta sencilla para romper el circuito entre **informarse** y **actuar**.
 
 ## Por qué este nombre
 
-**Ibaitik itsasora**: del río hasta el mar.
+**Ibaitik itsasora**: del río hasta el mar. **Albisteak**: noticias.
 
 Es un lema de solidaridad con Palestina, y lo llevamos a conciencia.
 
