@@ -60,19 +60,24 @@ class ConsultaColectivosRelacionados {
   const ConsultaColectivosRelacionados({
     required this.slugsTopicsCsv,
     required this.territorio,
+    this.slugsDestacadosCsv = '',
   });
 
   final String slugsTopicsCsv;
+
+  /// Temáticas de las que habla el titular, de entre las anteriores.
+  final String slugsDestacadosCsv;
   final String territorio;
 
   @override
   bool operator ==(Object other) =>
       other is ConsultaColectivosRelacionados &&
       other.slugsTopicsCsv == slugsTopicsCsv &&
+      other.slugsDestacadosCsv == slugsDestacadosCsv &&
       other.territorio == territorio;
 
   @override
-  int get hashCode => Object.hash(slugsTopicsCsv, territorio);
+  int get hashCode => Object.hash(slugsTopicsCsv, slugsDestacadosCsv, territorio);
 }
 
 /// Lo que enseña el bloque "¿Quién se organiza sobre esto?".
@@ -120,6 +125,9 @@ final colectivosRelacionadosProvider = FutureProvider.autoDispose
         candidatos: candidatos,
         slugsDelItem: consulta.slugsTopicsCsv.split(',').toSet(),
         territorioDelMedio: consulta.territorio,
+        slugsDestacados: consulta.slugsDestacadosCsv.isEmpty
+            ? const {}
+            : consulta.slugsDestacadosCsv.split(',').toSet(),
         limite: limite,
       );
       if (ordenados.isNotEmpty) {
@@ -409,6 +417,12 @@ class _BloqueOrganizing extends ConsumerWidget {
     final asyncColectivos = ref.watch(colectivosRelacionadosProvider(
       ConsultaColectivosRelacionados(
         slugsTopicsCsv: slugsCsv,
+        slugsDestacadosCsv: (temasDeLosQueHabla(
+          texto: '${item.title} ${item.excerpt}',
+          slugsDelItem: item.topics.map((t) => t.slug).toSet(),
+        ).toList()
+              ..sort())
+            .join(','),
         territorio: territorio,
       ),
     ));
@@ -418,7 +432,7 @@ class _BloqueOrganizing extends ConsumerWidget {
       children: [
         Row(
           children: [
-            const IconoUkabila(size: 22),
+            const IconoUkabila(size: 26),
             const SizedBox(width: 8),
             Expanded(
               child: Text(

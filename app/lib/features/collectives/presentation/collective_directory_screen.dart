@@ -93,7 +93,7 @@ class _EstadoCuerpoColectivos extends ConsumerState<_CuerpoColectivos> {
         title: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const IconoUkabila(size: 22),
+            const IconoUkabila(size: 26),
             const SizedBox(width: 8),
             Flexible(child: Text(textos.directoryTitle, overflow: TextOverflow.ellipsis)),
           ],
@@ -335,6 +335,11 @@ class _ContenidoDirectorio extends ConsumerWidget {
             padding: const EdgeInsets.symmetric(horizontal: 24),
             child: Column(
               children: [
+                IconoUkabila(
+                  size: 64,
+                  color: Theme.of(context).colorScheme.onSurfaceVariant,
+                ),
+                const SizedBox(height: 16),
                 Text(
                   textos.directoryEmpty,
                   textAlign: TextAlign.center,

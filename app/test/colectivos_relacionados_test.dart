@@ -100,4 +100,49 @@ void main() {
       isEmpty,
     );
   });
+
+  group('temasDeLosQueHabla', () {
+    const heredados = {'vivienda', 'cultura', 'feminismos', 'derechos-civiles'};
+
+    test('detecta la temática del titular con tildes, plurales y HTML', () {
+      expect(
+        temasDeLosQueHabla(
+          texto: 'Paran un <b>DESAHUCIO</b> en Vallecas: «la vivienda es un derecho»',
+          slugsDelItem: heredados,
+        ),
+        {'vivienda'},
+      );
+      expect(
+        temasDeLosQueHabla(texto: 'Etxebizitzaren aldeko manifestazioa', slugsDelItem: heredados),
+        {'vivienda'},
+      );
+    });
+
+    test('sólo mira comienzos de palabra y temáticas que la noticia tiene', () {
+      expect(
+        temasDeLosQueHabla(texto: 'Una oficina nueva en el barrio', slugsDelItem: heredados),
+        isEmpty,
+      );
+      expect(
+        temasDeLosQueHabla(texto: 'Huelga indefinida en el metal', slugsDelItem: heredados),
+        isEmpty,
+      );
+    });
+
+    test('la temática del titular manda sobre una heredada más rara', () {
+      final candidatos = [
+        colectivo('Raro', ['juventud']),
+        colectivo('Casa1', ['vivienda']),
+        colectivo('Casa2', ['vivienda']),
+        colectivo('Casa3', ['vivienda']),
+      ];
+      final orden = ordenarColectivosRelacionados(
+        candidatos: candidatos,
+        slugsDelItem: {'juventud', 'vivienda'},
+        slugsDestacados: {'vivienda'},
+        territorioDelMedio: '',
+      );
+      expect(nombres(orden).last, 'Raro');
+    });
+  });
 }
