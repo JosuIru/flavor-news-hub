@@ -1,0 +1,15 @@
+Errekatik itsasora · Albisteak reúne en una sola app los medios alternativos y los colectivos que se organizan.
+
+«Errekatik itsasora» significa en euskera «del arroyo al mar»: muchas voces pequeñas que acaban en el mismo sitio, y un guiño a «del río hasta el mar».
+
+Qué encontrarás:
+• Titulares de medios alternativos en castellano, euskera, catalán y gallego, ordenados por fecha. Sin algoritmo.
+• Vídeos y canales de TV libres.
+• Radios en directo y podcasts.
+• Música libre (Funkwhale, Audius, Jamendo, Archive.org) y acceso a Ravero Studio.
+• Directorio de colectivos y mapa para encontrarlos. En cada noticia, «¿Quién se organiza sobre esto?».
+• Widgets de titulares, vídeos, podcasts, radio y música.
+
+Sin publicidad, sin tracking y sin cuenta. Software libre (AGPL-3.0).
+
+Antes se llamaba Flavor News Hub.
