@@ -843,6 +843,21 @@ class AppLocalizationsEu extends AppLocalizations {
   String get musicSearchPrompt => 'Idatzi musika federatua bilatzeko.';
 
   @override
+  String get raveroDescription => 'Jo ahala bere kabuz konposatzen den musika.';
+
+  @override
+  String get raveroListen => 'Entzun';
+
+  @override
+  String get raveroCreate => 'Sortu';
+
+  @override
+  String get raveroYourSong => 'Zure abestia';
+
+  @override
+  String get raveroOpensInBrowser => 'Nabigatzailean irekitzen da';
+
+  @override
   String get musicGenresHeader => 'Generoak';
 
   @override

@@ -833,6 +833,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get musicSearchPrompt => 'Type to search federated music.';
 
   @override
+  String get raveroDescription => 'Music that composes itself as it plays.';
+
+  @override
+  String get raveroListen => 'Listen';
+
+  @override
+  String get raveroCreate => 'Create';
+
+  @override
+  String get raveroYourSong => 'Your song';
+
+  @override
+  String get raveroOpensInBrowser => 'Opens in the browser';
+
+  @override
   String get musicGenresHeader => 'Genres';
 
   @override

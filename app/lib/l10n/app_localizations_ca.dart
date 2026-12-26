@@ -841,6 +841,21 @@ class AppLocalizationsCa extends AppLocalizations {
   String get musicSearchPrompt => 'Escriu per cercar música federada.';
 
   @override
+  String get raveroDescription => 'Música que es compon sola mentre sona.';
+
+  @override
+  String get raveroListen => 'Escolta';
+
+  @override
+  String get raveroCreate => 'Crea';
+
+  @override
+  String get raveroYourSong => 'La teva cançó';
+
+  @override
+  String get raveroOpensInBrowser => 'S’obre al navegador';
+
+  @override
   String get musicGenresHeader => 'Gèneres';
 
   @override

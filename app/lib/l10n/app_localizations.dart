@@ -1598,6 +1598,36 @@ abstract class AppLocalizations {
   /// **'Escribe para buscar música federada.'**
   String get musicSearchPrompt;
 
+  /// No description provided for @raveroDescription.
+  ///
+  /// In es, this message translates to:
+  /// **'Música que se compone sola mientras suena.'**
+  String get raveroDescription;
+
+  /// No description provided for @raveroListen.
+  ///
+  /// In es, this message translates to:
+  /// **'Escuchar'**
+  String get raveroListen;
+
+  /// No description provided for @raveroCreate.
+  ///
+  /// In es, this message translates to:
+  /// **'Crear'**
+  String get raveroCreate;
+
+  /// No description provided for @raveroYourSong.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu canción'**
+  String get raveroYourSong;
+
+  /// No description provided for @raveroOpensInBrowser.
+  ///
+  /// In es, this message translates to:
+  /// **'Se abre en el navegador'**
+  String get raveroOpensInBrowser;
+
   /// No description provided for @musicGenresHeader.
   ///
   /// In es, this message translates to:
