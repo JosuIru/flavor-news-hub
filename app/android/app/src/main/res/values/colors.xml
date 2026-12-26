@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="splash_background">#222327</color>
-    <color name="brand_primary">#222327</color>
+    <color name="splash_background">#16171A</color>
+    <color name="brand_primary">#16171A</color>
     <color name="brand_on_primary">#ffffff</color>
 </resources>
