@@ -15,7 +15,7 @@
   },
   {
     "id": 6933,
-    "name": "À l&#8217;encontre",
+    "name": "À l’encontre",
     "slug": "a-lencontre",
     "feed_url": "https://alencontre.org/feed",
     "feed_type": "rss",
@@ -2980,7 +2980,7 @@
     "feed_url": "https://pobresaenergetica.es/es/feed/",
     "feed_type": "rss",
     "website_url": "https://pobresaenergetica.es/es/",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "languages": [
       "es"
     ],
@@ -2998,7 +2998,7 @@
     "feed_url": "https://stopmaremortum.org/feed/",
     "feed_type": "rss",
     "website_url": "https://stopmaremortum.org/",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "languages": [
       "es"
     ],
@@ -3050,7 +3050,7 @@
     "feed_url": "https://caladona.org/feed/",
     "feed_type": "rss",
     "website_url": "https://caladona.org/",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "languages": [
       "es"
     ],
@@ -4373,7 +4373,7 @@
     "feed_url": "https://iniciativapolasturianu.org/feed/",
     "feed_type": "rss",
     "website_url": "https://iniciativapolasturianu.org",
-    "territory": "Asturias",
+    "territory": "Asturies",
     "languages": [
       "ast",
       "es"
@@ -5267,7 +5267,7 @@
     "feed_url": "https://www.ecologistasenaccion.org/feed/",
     "feed_type": "rss",
     "website_url": "https://www.ecologistasenaccion.org",
-    "territory": "Estado",
+    "territory": "Estado español",
     "languages": [
       "es"
     ],
@@ -5632,5 +5632,3971 @@
     ],
     "topics": [],
     "es_movimiento": false
+  },
+  {
+    "id": 7452,
+    "name": "The Electronic Intifada",
+    "slug": "the-electronic-intifada",
+    "feed_url": "https://electronicintifada.net/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://electronicintifada.net",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7453,
+    "name": "Mondoweiss",
+    "slug": "mondoweiss",
+    "feed_url": "https://mondoweiss.net/feed/",
+    "feed_type": "rss",
+    "website_url": "https://mondoweiss.net",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7454,
+    "name": "Middle East Monitor",
+    "slug": "middle-east-monitor",
+    "feed_url": "https://www.middleeastmonitor.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.middleeastmonitor.com",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7455,
+    "name": "Drop Site News",
+    "slug": "drop-site-news",
+    "feed_url": "https://www.dropsitenews.com/feed",
+    "feed_type": "rss",
+    "website_url": "https://www.dropsitenews.com",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7456,
+    "name": "Mada Masr",
+    "slug": "mada-masr",
+    "feed_url": "https://www.madamasr.com/en/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.madamasr.com/en",
+    "territory": "Egipto",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7457,
+    "name": "Palestinian Centre for Human Rights",
+    "slug": "palestinian-centre-for-human-rights",
+    "feed_url": "https://pchrgaza.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://pchrgaza.org",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7458,
+    "name": "The Public Source",
+    "slug": "the-public-source",
+    "feed_url": "https://thepublicsource.org/feed",
+    "feed_type": "rss",
+    "website_url": "https://thepublicsource.org",
+    "territory": "Líbano",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7459,
+    "name": "MERIP · Middle East Report",
+    "slug": "merip-middle-east-report",
+    "feed_url": "https://www.merip.org/rss/",
+    "feed_type": "rss",
+    "website_url": "https://merip.org",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7460,
+    "name": "Rumbo a Gaza",
+    "slug": "rumbo-a-gaza",
+    "feed_url": "https://www.rumboagaza.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://rumboagaza.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7461,
+    "name": "Orient XXI (español)",
+    "slug": "orient-xxi-espanol",
+    "feed_url": "https://orientxxi.info/spip.php?page=backend&lang=es",
+    "feed_type": "rss",
+    "website_url": "https://orientxxi.info",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7462,
+    "name": "Mundubat",
+    "slug": "mundubat",
+    "feed_url": "https://www.mundubat.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.mundubat.org",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7464,
+    "name": "Rojava Azadi Madrid",
+    "slug": "rojava-azadi-madrid",
+    "feed_url": "https://rojavaazadimadrid.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://rojavaazadimadrid.org",
+    "territory": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7465,
+    "name": "ECSaharaui",
+    "slug": "ecsaharaui",
+    "feed_url": "https://ecsaharaui.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.ecsaharaui.com",
+    "territory": "Sáhara Occidental",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7466,
+    "name": "Por un Sahara Libre",
+    "slug": "por-un-sahara-libre",
+    "feed_url": "https://porunsaharalibre.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://porunsaharalibre.org",
+    "territory": "Sáhara Occidental",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7467,
+    "name": "Western Sahara Resource Watch",
+    "slug": "western-sahara-resource-watch",
+    "feed_url": "https://wsrw.org/es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://wsrw.org/es",
+    "territory": "Sáhara Occidental",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7468,
+    "name": "Africa Is a Country",
+    "slug": "africa-is-a-country",
+    "feed_url": "https://africasacountry.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://africasacountry.com",
+    "territory": "África",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7469,
+    "name": "African Arguments",
+    "slug": "african-arguments",
+    "feed_url": "https://africanarguments.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://africanarguments.org",
+    "territory": "África",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7470,
+    "name": "The Elephant",
+    "slug": "the-elephant",
+    "feed_url": "https://www.theelephant.info/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.theelephant.info",
+    "territory": "Kenia",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7471,
+    "name": "Mundo Negro",
+    "slug": "mundo-negro",
+    "feed_url": "https://mundonegro.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://mundonegro.es",
+    "territory": "África",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7472,
+    "name": "Wiriko",
+    "slug": "wiriko",
+    "feed_url": "https://www.wiriko.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.wiriko.org",
+    "territory": "África",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7473,
+    "name": "Himal Southasian",
+    "slug": "himal-southasian",
+    "feed_url": "https://www.himalmag.com/rss/",
+    "feed_type": "rss",
+    "website_url": "https://www.himalmag.com",
+    "territory": "Asia del Sur",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7474,
+    "name": "Bulatlat",
+    "slug": "bulatlat",
+    "feed_url": "https://www.bulatlat.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.bulatlat.com",
+    "territory": "Filipinas",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7475,
+    "name": "New Naratif",
+    "slug": "new-naratif",
+    "feed_url": "https://newnaratif.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://newnaratif.com",
+    "territory": "Sudeste Asiático",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7476,
+    "name": "Global Voices",
+    "slug": "global-voices",
+    "feed_url": "https://globalvoices.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://globalvoices.org",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7477,
+    "name": "Global Voices en español",
+    "slug": "global-voices-en-espanol",
+    "feed_url": "https://es.globalvoices.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://es.globalvoices.org",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7478,
+    "name": "IPS Noticias",
+    "slug": "ips-noticias",
+    "feed_url": "https://ipsnoticias.net/feed/",
+    "feed_type": "rss",
+    "website_url": "https://ipsnoticias.net",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7479,
+    "name": "Pressenza",
+    "slug": "pressenza",
+    "feed_url": "https://www.pressenza.com/es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.pressenza.com/es",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7480,
+    "name": "The Intercept",
+    "slug": "the-intercept",
+    "feed_url": "https://theintercept.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://theintercept.com",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7481,
+    "name": "Jacobin",
+    "slug": "jacobin",
+    "feed_url": "https://jacobin.com/feed",
+    "feed_type": "rss",
+    "website_url": "https://jacobin.com",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7482,
+    "name": "Truthout",
+    "slug": "truthout",
+    "feed_url": "https://truthout.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://truthout.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7483,
+    "name": "Common Dreams",
+    "slug": "common-dreams",
+    "feed_url": "https://www.commondreams.org/feeds/feed.rss",
+    "feed_type": "rss",
+    "website_url": "https://www.commondreams.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7484,
+    "name": "openDemocracy",
+    "slug": "opendemocracy",
+    "feed_url": "https://www.opendemocracy.net/rss/",
+    "feed_type": "rss",
+    "website_url": "https://www.opendemocracy.net/en",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7485,
+    "name": "Declassified UK",
+    "slug": "declassified-uk",
+    "feed_url": "https://www.declassifieduk.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.declassifieduk.org",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7486,
+    "name": "Tribune",
+    "slug": "tribune",
+    "feed_url": "https://tribunemag.co.uk/feed/",
+    "feed_type": "rss",
+    "website_url": "https://tribunemag.co.uk",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7487,
+    "name": "The Canary",
+    "slug": "the-canary",
+    "feed_url": "https://www.thecanary.co/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.thecanary.co",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7488,
+    "name": "Labor Notes",
+    "slug": "labor-notes",
+    "feed_url": "https://labornotes.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://labornotes.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7489,
+    "name": "Unicorn Riot",
+    "slug": "unicorn-riot",
+    "feed_url": "https://unicornriot.ninja/feed/",
+    "feed_type": "rss",
+    "website_url": "https://unicornriot.ninja",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7490,
+    "name": "CrimethInc",
+    "slug": "crimethinc",
+    "feed_url": "https://crimethinc.com/feed",
+    "feed_type": "rss",
+    "website_url": "https://crimethinc.com",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7491,
+    "name": "CrimethInc (español)",
+    "slug": "crimethinc-espanol",
+    "feed_url": "https://es.crimethinc.com/feed",
+    "feed_type": "rss",
+    "website_url": "https://es.crimethinc.com",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7492,
+    "name": "Waging Nonviolence",
+    "slug": "waging-nonviolence",
+    "feed_url": "https://wagingnonviolence.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://wagingnonviolence.org",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7493,
+    "name": "FAIR · Fairness & Accuracy in Reporting",
+    "slug": "fair-fairness-accuracy-in-reporting",
+    "feed_url": "https://fair.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://fair.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7494,
+    "name": "Bellingcat",
+    "slug": "bellingcat",
+    "feed_url": "https://www.bellingcat.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.bellingcat.com",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7495,
+    "name": "Black Agenda Report",
+    "slug": "black-agenda-report",
+    "feed_url": "https://www.blackagendareport.com/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.blackagendareport.com",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "antirracismo",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7496,
+    "name": "Grist",
+    "slug": "grist",
+    "feed_url": "https://grist.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://grist.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7497,
+    "name": "DeSmog",
+    "slug": "desmog",
+    "feed_url": "https://www.desmog.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.desmog.com",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7498,
+    "name": "Inside Climate News",
+    "slug": "inside-climate-news",
+    "feed_url": "https://insideclimatenews.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://insideclimatenews.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7499,
+    "name": "The Markup",
+    "slug": "the-markup",
+    "feed_url": "https://themarkup.org/feeds/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://themarkup.org",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "tecnologia-soberana"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7500,
+    "name": "Bella Caledonia",
+    "slug": "bella-caledonia",
+    "feed_url": "https://bellacaledonia.org.uk/feed/",
+    "feed_type": "rss",
+    "website_url": "https://bellacaledonia.org.uk",
+    "territory": "Escocia",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7501,
+    "name": "Nation.Cymru",
+    "slug": "nation-cymru",
+    "feed_url": "https://nation.cymru/feed.xml",
+    "feed_type": "rss",
+    "website_url": "https://nation.cymru",
+    "territory": "Gales",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7502,
+    "name": "An Phoblacht",
+    "slug": "an-phoblacht",
+    "feed_url": "https://www.anphoblacht.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.anphoblacht.com",
+    "territory": "Irlanda",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7503,
+    "name": "Naiz",
+    "slug": "naiz",
+    "feed_url": "https://www.naiz.eus/eu/rss/news.rss",
+    "feed_type": "rss",
+    "website_url": "https://www.naiz.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7504,
+    "name": "El Común",
+    "slug": "el-comun",
+    "feed_url": "https://elcomun.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://elcomun.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7505,
+    "name": "Nueva Tribuna",
+    "slug": "nueva-tribuna",
+    "feed_url": "https://www.nuevatribuna.es/rss/",
+    "feed_type": "rss",
+    "website_url": "https://www.nuevatribuna.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7506,
+    "name": "Sin Permiso",
+    "slug": "sin-permiso",
+    "feed_url": "https://www.sinpermiso.info/rss",
+    "feed_type": "rss",
+    "website_url": "https://www.sinpermiso.info",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "economia-social"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7507,
+    "name": "Mundo Obrero",
+    "slug": "mundo-obrero",
+    "feed_url": "https://mundoobrero.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.mundoobrero.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7508,
+    "name": "Nueva Revolución",
+    "slug": "nueva-revolucion",
+    "feed_url": "https://nuevarevolucion.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://nuevarevolucion.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7509,
+    "name": "Insurgente",
+    "slug": "insurgente",
+    "feed_url": "https://insurgente.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://insurgente.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7510,
+    "name": "El Viejo Topo · Topo Express",
+    "slug": "el-viejo-topo-topo-express",
+    "feed_url": "https://www.elviejotopo.com/topoexpress/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elviejotopo.com",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7511,
+    "name": "Le Monde diplomatique en español",
+    "slug": "le-monde-diplomatique-en-espanol",
+    "feed_url": "https://mondiplo.com/spip.php?page=backend",
+    "feed_type": "rss",
+    "website_url": "https://mondiplo.com",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7512,
+    "name": "Revista Pueblos",
+    "slug": "revista-pueblos",
+    "feed_url": "https://revistapueblos.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.revistapueblos.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7513,
+    "name": "AmecoPress",
+    "slug": "amecopress",
+    "feed_url": "https://amecopress.net/feed/",
+    "feed_type": "rss",
+    "website_url": "https://amecopress.net",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7514,
+    "name": "La Poderío",
+    "slug": "la-poderio",
+    "feed_url": "https://lapoderio.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://lapoderio.com",
+    "territory": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7515,
+    "name": "Feminicidio.net",
+    "slug": "feminicidio-net",
+    "feed_url": "https://feminicidio.net/feed/",
+    "feed_type": "rss",
+    "website_url": "https://feminicidio.net",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7516,
+    "name": "Tribuna Feminista",
+    "slug": "tribuna-feminista",
+    "feed_url": "https://tribunafeminista.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://tribunafeminista.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7517,
+    "name": "Afroféminas",
+    "slug": "afrofeminas",
+    "feed_url": "https://afrofeminas.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://afrofeminas.com",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "antirracismo",
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7518,
+    "name": "Baynana",
+    "slug": "baynana",
+    "feed_url": "https://baynana.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://baynana.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "migraciones",
+      "antirracismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7519,
+    "name": "A las Barricadas",
+    "slug": "a-las-barricadas",
+    "feed_url": "https://www.alasbarricadas.org/noticias/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.alasbarricadas.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7520,
+    "name": "Regeneración Libertaria",
+    "slug": "regeneracion-libertaria",
+    "feed_url": "https://regeneracionlibertaria.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.regeneracionlibertaria.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7521,
+    "name": "15/15\\15",
+    "slug": "15-15-15",
+    "feed_url": "https://www.15-15-15.org/webzine/es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.15-15-15.org",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7522,
+    "name": "Revista Soberanía Alimentaria",
+    "slug": "revista-soberania-alimentaria",
+    "feed_url": "https://www.soberaniaalimentaria.info/?format=feed&type=rss",
+    "feed_type": "rss",
+    "website_url": "https://www.soberaniaalimentaria.info",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "alimentacion",
+      "rural"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7523,
+    "name": "OMAL · Observatorio de Multinacionales en América Latina",
+    "slug": "omal-observatorio-de-multinacionales-en-america-latina",
+    "feed_url": "https://omal.info/feed/",
+    "feed_type": "rss",
+    "website_url": "https://omal.info",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "economia-social",
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7524,
+    "name": "Xnet",
+    "slug": "xnet",
+    "feed_url": "https://xnet-x.net/feed/",
+    "feed_type": "rss",
+    "website_url": "https://xnet-x.net",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "tecnologia-soberana",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7525,
+    "name": "Foro por la Memoria",
+    "slug": "foro-por-la-memoria",
+    "feed_url": "https://www.foroporlamemoria.info/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.foroporlamemoria.info",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "memoria-historica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7526,
+    "name": "ARMH · Recuperación de la Memoria Histórica",
+    "slug": "armh-recuperacion-de-la-memoria-historica",
+    "feed_url": "https://memoriahistorica.org.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://memoriahistorica.org.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "memoria-historica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7527,
+    "name": "El Faradio",
+    "slug": "el-faradio",
+    "feed_url": "https://www.elfaradio.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elfaradio.com",
+    "territory": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7528,
+    "name": "Briega",
+    "slug": "briega",
+    "feed_url": "https://www.briega.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.briega.org",
+    "territory": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7529,
+    "name": "Portal de Andalucía",
+    "slug": "portal-de-andalucia",
+    "feed_url": "https://portaldeandalucia.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://portaldeandalucia.org",
+    "territory": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7530,
+    "name": "El Salto Andalucía",
+    "slug": "el-salto-andalucia",
+    "feed_url": "https://www.elsaltodiario.com/andalucia/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elsaltodiario.com/andalucia",
+    "territory": "Andalucía",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7531,
+    "name": "El Salto Extremadura",
+    "slug": "el-salto-extremadura",
+    "feed_url": "https://www.elsaltodiario.com/extremadura/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elsaltodiario.com/extremadura",
+    "territory": "Extremadura",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "rural"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7532,
+    "name": "El Salto Hordago",
+    "slug": "el-salto-hordago",
+    "feed_url": "https://www.elsaltodiario.com/hordago/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elsaltodiario.com/hordago",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7533,
+    "name": "El Salto Galiza",
+    "slug": "el-salto-galiza",
+    "feed_url": "https://www.elsaltodiario.com/galicia/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elsaltodiario.com/galicia",
+    "territory": "Galicia",
+    "languages": [
+      "gl",
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7534,
+    "name": "Canarias Ahora",
+    "slug": "canarias-ahora",
+    "feed_url": "https://www.eldiario.es/rss/canariasahora/",
+    "feed_type": "rss",
+    "website_url": "https://www.eldiario.es/canariasahora/",
+    "territory": "Canarias",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7535,
+    "name": "Galiza Livre",
+    "slug": "galiza-livre",
+    "feed_url": "https://www.galizalivre.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.galizalivre.com",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7536,
+    "name": "Novas da Galiza",
+    "slug": "novas-da-galiza",
+    "feed_url": "https://novas.gal/feed/",
+    "feed_type": "rss",
+    "website_url": "https://novas.gal",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7537,
+    "name": "L'Accent",
+    "slug": "l-accent",
+    "feed_url": "https://laccent.cat/feed.xml",
+    "feed_type": "rss",
+    "website_url": "https://laccent.cat",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7538,
+    "name": "Llibertat.cat",
+    "slug": "llibertat-cat",
+    "feed_url": "https://www.llibertat.cat/rss/portada-llibertat.cat-001.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.llibertat.cat",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7539,
+    "name": "Catarsi Magazín",
+    "slug": "catarsi-magazin",
+    "feed_url": "https://catarsimagazin.cat/feed/",
+    "feed_type": "rss",
+    "website_url": "https://catarsimagazin.cat",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7540,
+    "name": "Mèdia.cat · Observatori Crític dels Mitjans",
+    "slug": "media-cat-observatori-critic-dels-mitjans",
+    "feed_url": "https://media.cat/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.media.cat",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7541,
+    "name": "Realitat",
+    "slug": "realitat",
+    "feed_url": "https://www.realitat.cat/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.realitat.cat",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7543,
+    "name": "ODG · Observatori del Deute en la Globalització",
+    "slug": "odg-observatori-del-deute-en-la-globalitzacio",
+    "feed_url": "https://odg.cat/blog/feed/",
+    "feed_type": "rss",
+    "website_url": "https://odg.cat",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "economia-social",
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7544,
+    "name": "Diari La Veu del País Valencià",
+    "slug": "diari-la-veu-del-pais-valencia",
+    "feed_url": "https://www.diarilaveu.cat/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.diarilaveu.cat",
+    "territory": "País Valencià",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7545,
+    "name": "dBalears",
+    "slug": "dbalears",
+    "feed_url": "https://www.dbalears.cat/feed.rss",
+    "feed_type": "rss",
+    "website_url": "https://www.dbalears.cat",
+    "territory": "Illes Balears",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7546,
+    "name": "Gedar",
+    "slug": "gedar",
+    "feed_url": "https://gedar.eus/rss/eu",
+    "feed_type": "rss",
+    "website_url": "https://gedar.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7547,
+    "name": "Kazeta",
+    "slug": "kazeta",
+    "feed_url": "https://www.kazeta.eus/eu/rss/sections/kazeta.rss",
+    "feed_type": "rss",
+    "website_url": "https://kazeta.eus",
+    "territory": "Iparralde",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7548,
+    "name": "Nabarralde",
+    "slug": "nabarralde",
+    "feed_url": "https://nabarralde.eus/feed/",
+    "feed_type": "rss",
+    "website_url": "https://nabarralde.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "memoria-historica",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7549,
+    "name": "Zientzia.eus (Elhuyar)",
+    "slug": "zientzia-eus-elhuyar",
+    "feed_url": "https://zientzia.eus/feed/",
+    "feed_type": "rss",
+    "website_url": "https://zientzia.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "educacion"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7550,
+    "name": "Jakin",
+    "slug": "jakin",
+    "feed_url": "https://jakin.eus/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.jakin.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7551,
+    "name": "Sare Antifaxista",
+    "slug": "sare-antifaxista",
+    "feed_url": "https://sareantifaxista.blogspot.com/feeds/posts/default",
+    "feed_type": "rss",
+    "website_url": "https://sareantifaxista.blogspot.com",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "antirracismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7552,
+    "name": "Ecuador Etxea",
+    "slug": "ecuador-etxea",
+    "feed_url": "https://www.ecuadoretxea.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.ecuadoretxea.org",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "internacional"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7553,
+    "name": "Goierriko Hitza",
+    "slug": "goierriko-hitza",
+    "feed_url": "https://goierri.hitza.eus/rss/albisteak/azala.xml",
+    "feed_type": "rss",
+    "website_url": "https://goierri.hitza.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7554,
+    "name": "Oarsoaldeko Hitza",
+    "slug": "oarsoaldeko-hitza",
+    "feed_url": "https://oarsoaldea.hitza.eus/rss/albisteak/azala.xml",
+    "feed_type": "rss",
+    "website_url": "https://oarsoaldea.hitza.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7555,
+    "name": "Urola Kostako Hitza",
+    "slug": "urola-kostako-hitza",
+    "feed_url": "https://urolakosta.hitza.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://urolakosta.hitza.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7556,
+    "name": "Irutxuloko Hitza",
+    "slug": "irutxuloko-hitza",
+    "feed_url": "https://irutxulo.hitza.eus/rss/albisteak/azala.xml",
+    "feed_type": "rss",
+    "website_url": "https://irutxulo.hitza.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7557,
+    "name": "Lea-Artibai eta Mutrikuko Hitza",
+    "slug": "lea-artibai-eta-mutrikuko-hitza",
+    "feed_url": "https://lea-artibaietamutriku.hitza.eus/rss/albisteak/azala.xml",
+    "feed_type": "rss",
+    "website_url": "https://lea-artibaietamutriku.hitza.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7558,
+    "name": "Busturialdeko Hitza",
+    "slug": "busturialdeko-hitza",
+    "feed_url": "https://busturialdea.hitza.eus/rss/albisteak/azala.xml",
+    "feed_type": "rss",
+    "website_url": "https://busturialdea.hitza.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7559,
+    "name": "Etakitto",
+    "slug": "etakitto",
+    "feed_url": "https://etakitto.eus/albisteak/aggregator/RSS",
+    "feed_type": "rss",
+    "website_url": "https://etakitto.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7560,
+    "name": "Alea",
+    "slug": "alea",
+    "feed_url": "https://alea.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://alea.eus",
+    "territory": "Araba",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7561,
+    "name": "Kronika",
+    "slug": "kronika",
+    "feed_url": "https://kronika.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://kronika.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7562,
+    "name": "Guaixe",
+    "slug": "guaixe",
+    "feed_url": "https://guaixe.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://guaixe.eus",
+    "territory": "Nafarroa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7563,
+    "name": "Hiruka",
+    "slug": "hiruka",
+    "feed_url": "https://hiruka.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://hiruka.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7564,
+    "name": "Noaua",
+    "slug": "noaua",
+    "feed_url": "https://noaua.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://noaua.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7565,
+    "name": "Maxixatzen",
+    "slug": "maxixatzen",
+    "feed_url": "https://maxixatzen.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://maxixatzen.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7566,
+    "name": "Txintxarri",
+    "slug": "txintxarri",
+    "feed_url": "https://txintxarri.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://txintxarri.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7567,
+    "name": "Baleike",
+    "slug": "baleike",
+    "feed_url": "https://baleike.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://baleike.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7568,
+    "name": "Uztarria",
+    "slug": "uztarria",
+    "feed_url": "https://uztarria.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://uztarria.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7569,
+    "name": "Plaentxia",
+    "slug": "plaentxia",
+    "feed_url": "https://plaentxia.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://plaentxia.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7570,
+    "name": "Aikor",
+    "slug": "aikor",
+    "feed_url": "https://aikor.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://aikor.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7571,
+    "name": "Mailope",
+    "slug": "mailope",
+    "feed_url": "https://mailope.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://mailope.eus",
+    "territory": "Nafarroa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7572,
+    "name": "28 Kanala",
+    "slug": "28-kanala",
+    "feed_url": "https://28kanala.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://28kanala.eus",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7573,
+    "name": "Amezti",
+    "slug": "amezti",
+    "feed_url": "https://amezti.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://amezti.eus",
+    "territory": "Nafarroa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7574,
+    "name": "Begitu",
+    "slug": "begitu",
+    "feed_url": "https://begitu.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://begitu.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7575,
+    "name": "Drogetenitturri",
+    "slug": "drogetenitturri",
+    "feed_url": "https://drogetenitturri.eus/aktualitatea/feed-rss",
+    "feed_type": "rss",
+    "website_url": "https://drogetenitturri.eus",
+    "territory": "Bizkaia",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7576,
+    "name": "LAB Sindikatua (albisteak)",
+    "slug": "lab-sindikatua-albisteak",
+    "feed_url": "https://www.lab.eus/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.lab.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7577,
+    "name": "ELA Sindikatua (albisteak)",
+    "slug": "ela-sindikatua-albisteak",
+    "feed_url": "https://www.ela.eus/eu/albisteak/RSS",
+    "feed_type": "rss",
+    "website_url": "https://www.ela.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7578,
+    "name": "ESK Sindikatua",
+    "slug": "esk-sindikatua",
+    "feed_url": "https://www.esk.eus/index.php/es/?format=feed&type=rss",
+    "feed_type": "rss",
+    "website_url": "https://www.esk.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "es",
+      "eu"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7579,
+    "name": "Steilas (albisteak)",
+    "slug": "steilas-albisteak",
+    "feed_url": "https://steilas.eus/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.steilas.eus",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "educacion"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7580,
+    "name": "CNT",
+    "slug": "cnt",
+    "feed_url": "https://www.cnt.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.cnt.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7581,
+    "name": "Co.bas",
+    "slug": "co-bas",
+    "feed_url": "https://www.cobas.es/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.cobas.es",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7582,
+    "name": "La Intersindical",
+    "slug": "la-intersindical",
+    "feed_url": "https://laintersindical.cat/feed/",
+    "feed_type": "rss",
+    "website_url": "https://laintersindical.cat",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7583,
+    "name": "CIG · Avantar",
+    "slug": "cig-avantar",
+    "feed_url": "https://www.cig.gal/share/avantar.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.cig.gal",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7584,
+    "name": "Intersindical Valenciana",
+    "slug": "intersindical-valenciana",
+    "feed_url": "https://intersindical.org/rss",
+    "feed_type": "rss",
+    "website_url": "https://intersindical.org",
+    "territory": "País Valencià",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7585,
+    "name": "Basta!",
+    "slug": "basta",
+    "feed_url": "https://basta.media/spip.php?page=backend",
+    "feed_type": "rss",
+    "website_url": "https://basta.media",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "laboral",
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7586,
+    "name": "Contretemps",
+    "slug": "contretemps",
+    "feed_url": "https://www.contretemps.eu/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.contretemps.eu",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7587,
+    "name": "lundimatin",
+    "slug": "lundimatin",
+    "feed_url": "https://lundi.am/spip.php?page=backend",
+    "feed_type": "rss",
+    "website_url": "https://lundi.am",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7588,
+    "name": "StreetPress",
+    "slug": "streetpress",
+    "feed_url": "https://www.streetpress.com/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.streetpress.com",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "antirracismo",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7589,
+    "name": "il manifesto",
+    "slug": "il-manifesto",
+    "feed_url": "https://cms.ilmanifesto.it/feed",
+    "feed_type": "rss",
+    "website_url": "https://ilmanifesto.it",
+    "territory": "Italia",
+    "languages": [
+      "it"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7590,
+    "name": "DINAMOpress",
+    "slug": "dinamopress",
+    "feed_url": "https://www.dinamopress.it/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.dinamopress.it",
+    "territory": "Italia",
+    "languages": [
+      "it"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7591,
+    "name": "InfoAut",
+    "slug": "infoaut",
+    "feed_url": "https://infoaut.org/feed.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.infoaut.org",
+    "territory": "Italia",
+    "languages": [
+      "it"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7592,
+    "name": "AbrilAbril",
+    "slug": "abrilabril",
+    "feed_url": "https://www.abrilabril.pt/rss.xml",
+    "feed_type": "rss",
+    "website_url": "https://www.abrilabril.pt",
+    "territory": "Portugal",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7593,
+    "name": "analyse & kritik",
+    "slug": "analyse-kritik",
+    "feed_url": "https://www.akweb.de/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.akweb.de",
+    "territory": "Alemania",
+    "languages": [
+      "de"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7594,
+    "name": "Jacobin América Latina",
+    "slug": "jacobin-america-latina",
+    "feed_url": "https://jacobinlat.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://jacobinlat.com",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7595,
+    "name": "ANRed",
+    "slug": "anred",
+    "feed_url": "https://www.anred.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.anred.org",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7596,
+    "name": "lavaca",
+    "slug": "lavaca",
+    "feed_url": "https://lavaca.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://lavaca.org",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "economia-social",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7597,
+    "name": "Agencia Tierra Viva",
+    "slug": "agencia-tierra-viva",
+    "feed_url": "https://agenciatierraviva.com.ar/feed/",
+    "feed_type": "rss",
+    "website_url": "https://agenciatierraviva.com.ar",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "rural",
+      "ecologismo"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7598,
+    "name": "Revista Anfibia",
+    "slug": "revista-anfibia",
+    "feed_url": "https://www.revistaanfibia.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.revistaanfibia.com",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7599,
+    "name": "LatFem",
+    "slug": "latfem",
+    "feed_url": "https://latfem.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://latfem.org",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7600,
+    "name": "Agencia Presentes",
+    "slug": "agencia-presentes",
+    "feed_url": "https://agenciapresentes.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://agenciapresentes.org",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7601,
+    "name": "Volcánicas",
+    "slug": "volcanicas",
+    "feed_url": "https://volcanicas.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://volcanicas.com",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7602,
+    "name": "Brasil de Fato",
+    "slug": "brasil-de-fato",
+    "feed_url": "https://www.brasildefato.com.br/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.brasildefato.com.br",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica",
+      "rural"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7603,
+    "name": "Mídia NINJA",
+    "slug": "midia-ninja",
+    "feed_url": "https://midianinja.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://midianinja.org",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7604,
+    "name": "Agência Pública",
+    "slug": "agencia-publica",
+    "feed_url": "https://apublica.org/feed/",
+    "feed_type": "rss",
+    "website_url": "https://apublica.org",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7605,
+    "name": "El Ciudadano",
+    "slug": "el-ciudadano",
+    "feed_url": "https://www.elciudadano.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.elciudadano.com",
+    "territory": "Chile",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7606,
+    "name": "Semanario Brecha",
+    "slug": "semanario-brecha",
+    "feed_url": "https://brecha.com.uy/feed/",
+    "feed_type": "rss",
+    "website_url": "https://brecha.com.uy",
+    "territory": "Uruguay",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7607,
+    "name": "Colombia Informa",
+    "slug": "colombia-informa",
+    "feed_url": "https://www.colombiainforma.info/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.colombiainforma.info",
+    "territory": "Colombia",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7608,
+    "name": "Pie de Página",
+    "slug": "pie-de-pagina",
+    "feed_url": "https://piedepagina.mx/feed/",
+    "feed_type": "rss",
+    "website_url": "https://piedepagina.mx",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7609,
+    "name": "ZonaDocs",
+    "slug": "zonadocs",
+    "feed_url": "https://www.zonadocs.mx/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.zonadocs.mx",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7610,
+    "name": "Enlace Zapatista",
+    "slug": "enlace-zapatista",
+    "feed_url": "https://enlacezapatista.ezln.org.mx/feed/",
+    "feed_type": "rss",
+    "website_url": "https://enlacezapatista.ezln.org.mx",
+    "territory": "Chiapas",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "rural"
+    ],
+    "medium_type": "news",
+    "es_movimiento": true
+  },
+  {
+    "id": 7611,
+    "name": "Plaza Pública",
+    "slug": "plaza-publica",
+    "feed_url": "https://plazapublica.com.gt/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.plazapublica.com.gt",
+    "territory": "Guatemala",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7612,
+    "name": "Agencia Ocote",
+    "slug": "agencia-ocote",
+    "feed_url": "https://www.agenciaocote.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.agenciaocote.com",
+    "territory": "Guatemala",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7613,
+    "name": "Contracorriente",
+    "slug": "contracorriente",
+    "feed_url": "https://contracorriente.red/feed/",
+    "feed_type": "rss",
+    "website_url": "https://contracorriente.red",
+    "territory": "Honduras",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7614,
+    "name": "Alharaca",
+    "slug": "alharaca",
+    "feed_url": "https://www.alharaca.sv/feed/",
+    "feed_type": "rss",
+    "website_url": "https://www.alharaca.sv",
+    "territory": "El Salvador",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7615,
+    "name": "Muy Waso",
+    "slug": "muy-waso",
+    "feed_url": "https://muywaso.com/feed/",
+    "feed_type": "rss",
+    "website_url": "https://muywaso.com",
+    "territory": "Bolivia",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos",
+      "cultura"
+    ],
+    "medium_type": "news",
+    "es_movimiento": false
+  },
+  {
+    "id": 7616,
+    "name": "El Salto (YouTube)",
+    "slug": "el-salto-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTchro8YRF6DZpVDJJu1_uw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCTchro8YRF6DZpVDJJu1_uw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7617,
+    "name": "Carne Cruda (YouTube)",
+    "slug": "carne-cruda-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2T5UXo4wIFnkrWi7qKZR1Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC2T5UXo4wIFnkrWi7qKZR1Q",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7618,
+    "name": "CTXT (YouTube)",
+    "slug": "ctxt-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOQmYq0_36XTJZKX1ngTnMw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCOQmYq0_36XTJZKX1ngTnMw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7619,
+    "name": "Público (YouTube)",
+    "slug": "publico-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVimQoXNCZuEnZRVAbuYMiw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVimQoXNCZuEnZRVAbuYMiw",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7620,
+    "name": "infoLibre (YouTube)",
+    "slug": "infolibre-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKNT5nrVgFst48AXQAFuH1Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCKNT5nrVgFst48AXQAFuH1Q",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7621,
+    "name": "Traficantes de Sueños",
+    "slug": "traficantes-de-suenos",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRMUh8n03HR1o7VB4vDYRCA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRMUh8n03HR1o7VB4vDYRCA",
+    "territory": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7622,
+    "name": "Viento Sur (YouTube)",
+    "slug": "viento-sur-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5IjmXUM1Y7_a-jIWrieoUg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC5IjmXUM1Y7_a-jIWrieoUg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7623,
+    "name": "Ecologistas en Acción (YouTube)",
+    "slug": "ecologistas-en-accion-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAmTpi4bryd5LCUEIm4zRAg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCAmTpi4bryd5LCUEIm4zRAg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7624,
+    "name": "Greenpeace España (YouTube)",
+    "slug": "greenpeace-espana-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8k1bQtLStynnqEfMB8c7dA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC8k1bQtLStynnqEfMB8c7dA",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7625,
+    "name": "Sindicato de Inquilinas de Madrid (YouTube)",
+    "slug": "sindicato-de-inquilinas-de-madrid-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnLc5Q5S2Ran3Qdfs2S3VBA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCnLc5Q5S2Ran3Qdfs2S3VBA",
+    "territory": "Madrid",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7626,
+    "name": "Sindicat de Llogateres (YouTube)",
+    "slug": "sindicat-de-llogateres-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnH9bN4pNnX5cpa_lgoih6w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCnH9bN4pNnX5cpa_lgoih6w",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "vivienda"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7627,
+    "name": "Pikara Magazine (YouTube)",
+    "slug": "pikara-magazine-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjNWvlu4LNpqL6wpaEc8Q8w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCjNWvlu4LNpqL6wpaEc8Q8w",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "feminismos"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7628,
+    "name": "Afroféminas (YouTube)",
+    "slug": "afrofeminas-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3_zNqwVwGh4Sa38mzFylkQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC3_zNqwVwGh4Sa38mzFylkQ",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "antirracismo",
+      "feminismos"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7629,
+    "name": "AraInfo (YouTube)",
+    "slug": "arainfo-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQSlJ6LMAKZeqAbzASRweaQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCQSlJ6LMAKZeqAbzASRweaQ",
+    "territory": "Aragón",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7630,
+    "name": "El Faradio (YouTube)",
+    "slug": "el-faradio-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClOyN2Idb6RV5d1Ti88G1eA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UClOyN2Idb6RV5d1Ti88G1eA",
+    "territory": "Cantabria",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7631,
+    "name": "La Directa (YouTube)",
+    "slug": "la-directa-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQap3LpZlNqICpedgk7glyQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCQap3LpZlNqICpedgk7glyQ",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7632,
+    "name": "VilaWeb (YouTube)",
+    "slug": "vilaweb-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaYXWVFYirJdDmprjozHdmA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCaYXWVFYirJdDmprjozHdmA",
+    "territory": "Països Catalans",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7633,
+    "name": "Crític (YouTube)",
+    "slug": "critic-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGFxdeUWz-NO0JuWjC2n9mA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCGFxdeUWz-NO0JuWjC2n9mA",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7634,
+    "name": "Òmnium Cultural (YouTube)",
+    "slug": "omnium-cultural-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjRwn2i5jVAdeYE6PTsnNLQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCjRwn2i5jVAdeYE6PTsnNLQ",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7635,
+    "name": "Nós Televisión",
+    "slug": "nos-television",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7E39RyOqx_UkouqoZYJ8Rw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC7E39RyOqx_UkouqoZYJ8Rw",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7636,
+    "name": "Praza (YouTube)",
+    "slug": "praza-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPT8yrs6YnIngJ_GrwOc7FQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCPT8yrs6YnIngJ_GrwOc7FQ",
+    "territory": "Galicia",
+    "languages": [
+      "gl"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7637,
+    "name": "Argia (YouTube)",
+    "slug": "argia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRWxdZMS3w1jL00YM_PgNOA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRWxdZMS3w1jL00YM_PgNOA",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7638,
+    "name": "Berria TB",
+    "slug": "berria-tb",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC2hbw0O8Z6v0KHjVcT0XfsQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC2hbw0O8Z6v0KHjVcT0XfsQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "politica",
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7639,
+    "name": "Hamaika Telebista (YouTube)",
+    "slug": "hamaika-telebista-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkUWfmaX_ExsfBbMfP_5D2Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCkUWfmaX_ExsfBbMfP_5D2Q",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7640,
+    "name": "Naiz (YouTube)",
+    "slug": "naiz-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8CFvtBvuHYVZfMeQLldh1w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC8CFvtBvuHYVZfMeQLldh1w",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7641,
+    "name": "Hala Bideo",
+    "slug": "hala-bideo",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXc7QMsUgmYxYVVKsqAMahQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCXc7QMsUgmYxYVVKsqAMahQ",
+    "territory": "Araba",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "cultura",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7642,
+    "name": "Gedar (YouTube)",
+    "slug": "gedar-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCm4OCtE2yRiWBo7r2AdfbeQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCm4OCtE2yRiWBo7r2AdfbeQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7643,
+    "name": "LAB Sindikatua (YouTube)",
+    "slug": "lab-sindikatua-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCRkAMlkXksj4ZYLaGDP7PYw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCRkAMlkXksj4ZYLaGDP7PYw",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7644,
+    "name": "ELA Sindikatua (YouTube)",
+    "slug": "ela-sindikatua-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChJ_2d_1dHoJGLX5C2IpZAQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UChJ_2d_1dHoJGLX5C2IpZAQ",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu",
+      "es"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7645,
+    "name": "Goiena (YouTube)",
+    "slug": "goiena-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVHajSpxCkJ8-ml4E10ET0A",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVHajSpxCkJ8-ml4E10ET0A",
+    "territory": "Gipuzkoa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7646,
+    "name": "Euskalerria Irratia (YouTube)",
+    "slug": "euskalerria-irratia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC71OSwJiJQRllEi1hLR78Hg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC71OSwJiJQRllEi1hLR78Hg",
+    "territory": "Nafarroa",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7647,
+    "name": "Sare Herritarra",
+    "slug": "sare-herritarra",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJxn7mq-mjluMGskyG3p-Zw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCJxn7mq-mjluMGskyG3p-Zw",
+    "territory": "Euskal Herria",
+    "languages": [
+      "eu"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7648,
+    "name": "Democracy Now! en español",
+    "slug": "democracy-now-en-espanol",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCz-iqBxKCV4bSl3DRXr8sjw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCz-iqBxKCV4bSl3DRXr8sjw",
+    "territory": "Estados Unidos",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7649,
+    "name": "AJ+ Español",
+    "slug": "aj-espanol",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCS0lmlVIYVz2qeWlZ_ynIWg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCS0lmlVIYVz2qeWlZ_ynIWg",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false,
+    "ownership": "Financiación: Estado de Qatar (Al Jazeera Media Network).",
+    "legal_note": "Financiación estatal: Estado de Qatar. La línea editorial refleja la mirada geopolítica del Estado financiador — léelo como tal."
+  },
+  {
+    "id": 7650,
+    "name": "Middle East Eye",
+    "slug": "middle-east-eye",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR0fZh5SBxxMNYdg0VzRFkg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCR0fZh5SBxxMNYdg0VzRFkg",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7651,
+    "name": "The Electronic Intifada (YouTube)",
+    "slug": "the-electronic-intifada-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9jY5IcAA99wX8MZQ9K9r-Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC9jY5IcAA99wX8MZQ9K9r-Q",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7652,
+    "name": "Mondoweiss (YouTube)",
+    "slug": "mondoweiss-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7oQL6bXDLVlfRzeF8_KcGw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC7oQL6bXDLVlfRzeF8_KcGw",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7653,
+    "name": "Palestine Deep Dive",
+    "slug": "palestine-deep-dive",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLuNhKOeBYMt1KcfUmQdfWA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCLuNhKOeBYMt1KcfUmQdfWA",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7654,
+    "name": "Quds News Network",
+    "slug": "quds-news-network",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr3tVUYEqvVJTPqkggTFnyg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCr3tVUYEqvVJTPqkggTFnyg",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7655,
+    "name": "Zeteo",
+    "slug": "zeteo",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVG72F2Q5yCmLQfctNK6M2A",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCVG72F2Q5yCmLQfctNK6M2A",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7656,
+    "name": "Drop Site News (YouTube)",
+    "slug": "drop-site-news-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBMrOkjg3AbvLS5g1MhtlRQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCBMrOkjg3AbvLS5g1MhtlRQ",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7657,
+    "name": "Double Down News",
+    "slug": "double-down-news",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeRYN0tYBQVrC2cKsxJjdow",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCeRYN0tYBQVrC2cKsxJjdow",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7658,
+    "name": "Owen Jones",
+    "slug": "owen-jones",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSYCo8uRGF39qDCxF870K5Q",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCSYCo8uRGF39qDCxF870K5Q",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7659,
+    "name": "Declassified UK (YouTube)",
+    "slug": "declassified-uk-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9RMP_id1lChSSyLxg_VRqA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC9RMP_id1lChSSyLxg_VRqA",
+    "territory": "Reino Unido",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7660,
+    "name": "The Intercept (YouTube)",
+    "slug": "the-intercept-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCv002AUCZaPNwiADqwchijg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCv002AUCZaPNwiADqwchijg",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7661,
+    "name": "Jacobin (YouTube)",
+    "slug": "jacobin-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzGUT9PjV3SMBwjWXUYh4HA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCzGUT9PjV3SMBwjWXUYh4HA",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica",
+      "laboral"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7662,
+    "name": "Second Thought",
+    "slug": "second-thought",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJm2TgUqtK1_NLBrjNQ1P-w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCJm2TgUqtK1_NLBrjNQ1P-w",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7663,
+    "name": "Unicorn Riot (YouTube)",
+    "slug": "unicorn-riot-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeHbMlHDec5NmJfiQXMYGXQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCeHbMlHDec5NmJfiQXMYGXQ",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7664,
+    "name": "More Perfect Union",
+    "slug": "more-perfect-union",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCehBVAPy-bxmnbNARF-_tvA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCehBVAPy-bxmnbNARF-_tvA",
+    "territory": "Estados Unidos",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "laboral"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7665,
+    "name": "Bellingcat (YouTube)",
+    "slug": "bellingcat-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFl-GzKYeCW3iWjnQDuxzAA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCFl-GzKYeCW3iWjnQDuxzAA",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7666,
+    "name": "Forensic Architecture",
+    "slug": "forensic-architecture",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCEeyMdTjYEYESf_8HyiCRAg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCEeyMdTjYEYESf_8HyiCRAg",
+    "territory": "Internacional",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7667,
+    "name": "B'Tselem",
+    "slug": "b-tselem",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1jcOywn7roFr3JcSaEVozg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC1jcOywn7roFr3JcSaEVozg",
+    "territory": "Palestina",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "derechos-civiles",
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7668,
+    "name": "Rompeviento TV",
+    "slug": "rompeviento-tv",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBdM6w8S6kn90P0or3Z0kxQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCBdM6w8S6kn90P0or3Z0kxQ",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "politica",
+      "derechos-civiles"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7669,
+    "name": "Canal Abierto",
+    "slug": "canal-abierto",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgM-SJxnsz3aOSknY90_g6g",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCgM-SJxnsz3aOSknY90_g6g",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "laboral",
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7670,
+    "name": "La Garganta Poderosa",
+    "slug": "la-garganta-poderosa",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgbIE2fAUsqkY2oUpGsEgZQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCgbIE2fAUsqkY2oUpGsEgZQ",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7671,
+    "name": "lavaca TV",
+    "slug": "lavaca-tv",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC66TrRckw1CH0JX9_5BrXGw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC66TrRckw1CH0JX9_5BrXGw",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "economia-social"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7672,
+    "name": "Revista Anfibia (YouTube)",
+    "slug": "revista-anfibia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6-_PLkIeUiX0zs-WCKqyww",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC6-_PLkIeUiX0zs-WCKqyww",
+    "territory": "Argentina",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "cultura"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7673,
+    "name": "Brasil de Fato (YouTube)",
+    "slug": "brasil-de-fato-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOnuheHbS2DgZiAZFL0-Sbg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCOnuheHbS2DgZiAZFL0-Sbg",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica",
+      "rural"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7674,
+    "name": "Mídia NINJA (YouTube)",
+    "slug": "midia-ninja-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCwefw3viiiaxprsV6jgJvEA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCwefw3viiiaxprsV6jgJvEA",
+    "territory": "Brasil",
+    "languages": [
+      "pt"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7675,
+    "name": "Desinformémonos (YouTube)",
+    "slug": "desinformemonos-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNrGZZlL9SEhMbXotTIABCw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCNrGZZlL9SEhMbXotTIABCw",
+    "territory": "México",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7676,
+    "name": "Resumen Latinoamericano (YouTube)",
+    "slug": "resumen-latinoamericano-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbojUJsn3YaE_95sq_HzO4w",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCbojUJsn3YaE_95sq_HzO4w",
+    "territory": "Latinoamérica",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7677,
+    "name": "Pressenza (YouTube)",
+    "slug": "pressenza-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC86bf--bEAi5grLM2mThvwQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC86bf--bEAi5grLM2mThvwQ",
+    "territory": "Internacional",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7678,
+    "name": "Le Média",
+    "slug": "le-media",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT67YOMntJxfRnO_9bXDpvw",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCT67YOMntJxfRnO_9bXDpvw",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7679,
+    "name": "Blast",
+    "slug": "blast",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC__xRB5L4toU9yYawt_lIKg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC__xRB5L4toU9yYawt_lIKg",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "politica"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7680,
+    "name": "Reporterre",
+    "slug": "reporterre",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDn6zvBZNEWUv44xjgELicA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCDn6zvBZNEWUv44xjgELicA",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7681,
+    "name": "StreetPress (YouTube)",
+    "slug": "streetpress-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmbhrKMU_X7Gi47bZEEajEQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCmbhrKMU_X7Gi47bZEEajEQ",
+    "territory": "Francia",
+    "languages": [
+      "fr"
+    ],
+    "topics": [
+      "antirracismo"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7682,
+    "name": "Africa Is a Country (YouTube)",
+    "slug": "africa-is-a-country-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC29aKwRSbAQKhcNc8DqyETg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UC29aKwRSbAQKhcNc8DqyETg",
+    "territory": "África",
+    "languages": [
+      "en"
+    ],
+    "topics": [
+      "internacional"
+    ],
+    "es_movimiento": false
+  },
+  {
+    "id": 7683,
+    "name": "Extinction Rebellion España",
+    "slug": "extinction-rebellion-espana",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWaP4FnRdlFH_FhoQp6b8Xg",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCWaP4FnRdlFH_FhoQp6b8Xg",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "ecologismo"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7684,
+    "name": "Amnistía Internacional España",
+    "slug": "amnistia-internacional-espana",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR5b2KxoYSBGIc7Tg7I1DkA",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCR5b2KxoYSBGIc7Tg7I1DkA",
+    "territory": "Estado español",
+    "languages": [
+      "es"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
+  },
+  {
+    "id": 7685,
+    "name": "Irídia (YouTube)",
+    "slug": "iridia-youtube",
+    "feed_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIcZN9eMFUefsSCqRWTCKhQ",
+    "feed_type": "youtube",
+    "website_url": "https://www.youtube.com/channel/UCIcZN9eMFUefsSCqRWTCKhQ",
+    "territory": "Catalunya",
+    "languages": [
+      "ca"
+    ],
+    "topics": [
+      "derechos-civiles"
+    ],
+    "es_movimiento": true
   }
 ]

@@ -608,7 +608,7 @@
     "url": "http://localhost:10028/c/alianza-contra-la-pobreza-energetica/",
     "website_url": "https://pobresaenergetica.es/es/",
     "flavor_url": "",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "has_contact": true,
     "verified": true,
     "topics": [
@@ -637,7 +637,7 @@
     "url": "http://localhost:10028/c/stop-mare-mortum/",
     "website_url": "https://stopmaremortum.org/",
     "flavor_url": "",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "has_contact": true,
     "verified": true,
     "topics": [
@@ -759,7 +759,7 @@
     "url": "http://localhost:10028/c/ca-la-dona/",
     "website_url": "https://caladona.org/",
     "flavor_url": "",
-    "territory": "Cataluña",
+    "territory": "Catalunya",
     "has_contact": true,
     "verified": true,
     "topics": [
@@ -1096,6 +1096,9 @@
         "name": "Derechos civiles",
         "slug": "derechos-civiles"
       }
+    ],
+    "source_slugs": [
+      "lab-sindikatua-albisteak"
     ]
   },
   {
@@ -1115,6 +1118,9 @@
         "name": "Laboral",
         "slug": "laboral"
       }
+    ],
+    "source_slugs": [
+      "ela-sindikatua-albisteak"
     ]
   },
   {
@@ -1139,6 +1145,9 @@
         "name": "Educación",
         "slug": "educacion"
       }
+    ],
+    "source_slugs": [
+      "steilas-albisteak"
     ]
   },
   {
@@ -1488,7 +1497,10 @@
         "slug": "feminismos"
       }
     ],
-    "support_url": "https://www.mundubat.org/suscribete-a-nuestro-boletin-2/"
+    "support_url": "https://www.mundubat.org/suscribete-a-nuestro-boletin-2/",
+    "source_slugs": [
+      "mundubat"
+    ]
   },
   {
     "id": 6258,
@@ -1698,7 +1710,7 @@
     "slug": "iniciativa-pol-asturianu",
     "description": "Iniciativa social pola normalización del asturianu.",
     "website_url": "https://iniciativapolasturianu.org",
-    "territory": "Asturias",
+    "territory": "Asturies",
     "topics": [
       {
         "slug": "cultura"
@@ -2148,7 +2160,10 @@
         "slug": "laboral"
       }
     ],
-    "verified": true
+    "verified": true,
+    "source_slugs": [
+      "cig-avantar"
+    ]
   },
   {
     "id": 6292,
