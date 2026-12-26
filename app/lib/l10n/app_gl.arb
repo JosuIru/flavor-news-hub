@@ -179,6 +179,7 @@
   "savedAudioEmpty": "Aínda non marcaches como favorito ningún podcast nin canción. No reprodutor preme o corazón.",
   "itemOrganizingTitle": "Quen se organiza sobre isto?",
   "itemOrganizingEmpty": "Aínda non hai colectivos verificados neste directorio sobre estas temáticas. Se o teu colectivo encaixa, podes dalo de alta.",
+  "itemOrganizingNearby": "Non hai colectivos do directorio sobre estes temas. Estes traballan en {territory}:",
   "itemOrganizingSeeAll": "Ver todos",
   "sourceTitle": "Medio",
   "sourceListNews": "Ver novas deste medio",

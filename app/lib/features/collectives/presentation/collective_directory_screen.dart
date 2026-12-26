@@ -6,6 +6,7 @@ import 'package:go_router/go_router.dart';
 import '../../../core/filtros/filtros_transversales.dart';
 import '../../../core/providers/api_provider.dart';
 import '../../../core/widgets/barra_filtros_activos.dart';
+import '../../../core/widgets/icono_ukabila.dart';
 import '../../movimientos/data/movimientos_provider.dart';
 import '../data/colectivos_directorio_notifier.dart';
 import 'collective_card.dart';
@@ -89,7 +90,14 @@ class _EstadoCuerpoColectivos extends ConsumerState<_CuerpoColectivos> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(textos.directoryTitle),
+        title: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const IconoUkabila(size: 22),
+            const SizedBox(width: 8),
+            Flexible(child: Text(textos.directoryTitle, overflow: TextOverflow.ellipsis)),
+          ],
+        ),
         actions: [
           IconButton(
             icon: const Icon(Icons.search),

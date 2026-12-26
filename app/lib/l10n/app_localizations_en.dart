@@ -294,6 +294,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'No verified collectives yet in this directory for these topics. If your collective fits, you can submit it.';
 
   @override
+  String itemOrganizingNearby(String territory) {
+    return 'No collectives in the directory cover these topics. These work in $territory:';
+  }
+
+  @override
   String get itemOrganizingSeeAll => 'See all';
 
   @override

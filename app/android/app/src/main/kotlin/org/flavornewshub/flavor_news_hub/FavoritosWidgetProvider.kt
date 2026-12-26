@@ -86,16 +86,6 @@ class FavoritosWidgetProvider : AppWidgetProvider() {
         )
         views.setOnClickPendingIntent(R.id.fav_cabecera, pendingApp)
 
-        TemaWidget.aplicar(
-            context,
-            views,
-            idFondo = R.id.widget_root,
-            idsTextoPrincipal = listOf(
-                R.id.fav_cabecera,
-                R.id.fav_1_nombre, R.id.fav_2_nombre, R.id.fav_3_nombre,
-            ),
-            idsTextoSecundario = listOf(R.id.fav_vacio),
-        )
 
         appWidgetManager.updateAppWidget(widgetId, views)
     }

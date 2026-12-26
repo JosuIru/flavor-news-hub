@@ -113,6 +113,7 @@
   "savedAudioEmpty": "You haven't favourited any podcast or song yet. Tap the heart in the player.",
   "itemOrganizingTitle": "Who's organising around this?",
   "itemOrganizingEmpty": "No verified collectives yet in this directory for these topics. If your collective fits, you can submit it.",
+  "itemOrganizingNearby": "No collectives in the directory cover these topics. These work in {territory}:",
   "itemOrganizingSeeAll": "See all",
   "sourceTitle": "Source",
   "sourceListNews": "See this medium's news",

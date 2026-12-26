@@ -179,6 +179,7 @@
   "savedAudioEmpty": "Oraindik ez duzu podcast edo abestirik gogokoetan gorde. Erreproduzitzailean bihotza sakatu.",
   "itemOrganizingTitle": "Nor ari da horren inguruan antolatzen?",
   "itemOrganizingEmpty": "Oraindik ez dago kolektibo egiaztaturik gai hauentzako. Zure kolektiboa sartzen bada, alta eman dezakezu.",
+  "itemOrganizingNearby": "Direktorioan ez dago gai hauei buruzko kolektiborik. Hauek {territory} eremuan ari dira lanean:",
   "itemOrganizingSeeAll": "Ikusi guztiak",
   "sourceTitle": "Hedabidea",
   "sourceListNews": "Ikusi hedabide honen albisteak",

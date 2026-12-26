@@ -293,6 +293,11 @@ class AppLocalizationsGl extends AppLocalizations {
       'Aínda non hai colectivos verificados neste directorio sobre estas temáticas. Se o teu colectivo encaixa, podes dalo de alta.';
 
   @override
+  String itemOrganizingNearby(String territory) {
+    return 'Non hai colectivos do directorio sobre estes temas. Estes traballan en $territory:';
+  }
+
+  @override
   String get itemOrganizingSeeAll => 'Ver todos';
 
   @override

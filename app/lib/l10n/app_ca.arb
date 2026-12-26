@@ -113,6 +113,7 @@
   "savedAudioEmpty": "Encara no has marcat com a preferit cap pòdcast ni cançó. Al reproductor prem el cor.",
   "itemOrganizingTitle": "Qui s'organitza al voltant d'això?",
   "itemOrganizingEmpty": "Encara no hi ha col·lectius verificats en aquest directori per a aquestes temàtiques. Si el teu col·lectiu hi encaixa, pots donar-lo d'alta.",
+  "itemOrganizingNearby": "No hi ha col·lectius del directori sobre aquests temes. Aquests treballen a {territory}:",
   "itemOrganizingSeeAll": "Vés-hi tots",
   "sourceTitle": "Mitjà",
   "sourceListNews": "Veure les notícies d'aquest mitjà",

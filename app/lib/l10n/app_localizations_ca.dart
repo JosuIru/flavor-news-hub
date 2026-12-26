@@ -296,6 +296,11 @@ class AppLocalizationsCa extends AppLocalizations {
       'Encara no hi ha col·lectius verificats en aquest directori per a aquestes temàtiques. Si el teu col·lectiu hi encaixa, pots donar-lo d\'alta.';
 
   @override
+  String itemOrganizingNearby(String territory) {
+    return 'No hi ha col·lectius del directori sobre aquests temes. Aquests treballen a $territory:';
+  }
+
+  @override
   String get itemOrganizingSeeAll => 'Vés-hi tots';
 
   @override

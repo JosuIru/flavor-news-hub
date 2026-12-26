@@ -614,6 +614,12 @@ abstract class AppLocalizations {
   /// **'Aún no hay colectivos verificados en este directorio sobre estas temáticas. Si tu colectivo encaja, puedes darlo de alta.'**
   String get itemOrganizingEmpty;
 
+  /// No description provided for @itemOrganizingNearby.
+  ///
+  /// In es, this message translates to:
+  /// **'No hay colectivos del directorio sobre estos temas. Estos trabajan en {territory}:'**
+  String itemOrganizingNearby(String territory);
+
   /// No description provided for @itemOrganizingSeeAll.
   ///
   /// In es, this message translates to:

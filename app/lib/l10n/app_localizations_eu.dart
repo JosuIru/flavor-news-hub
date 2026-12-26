@@ -296,6 +296,11 @@ class AppLocalizationsEu extends AppLocalizations {
       'Oraindik ez dago kolektibo egiaztaturik gai hauentzako. Zure kolektiboa sartzen bada, alta eman dezakezu.';
 
   @override
+  String itemOrganizingNearby(String territory) {
+    return 'Direktorioan ez dago gai hauei buruzko kolektiborik. Hauek $territory eremuan ari dira lanean:';
+  }
+
+  @override
   String get itemOrganizingSeeAll => 'Ikusi guztiak';
 
   @override

@@ -107,6 +107,12 @@
   "savedAudioEmpty": "Todavía no has marcado como favorito ningún pódcast ni canción. En el reproductor pulsa el corazón.",
   "itemOrganizingTitle": "¿Quién se organiza sobre esto?",
   "itemOrganizingEmpty": "Aún no hay colectivos verificados en este directorio sobre estas temáticas. Si tu colectivo encaja, puedes darlo de alta.",
+  "itemOrganizingNearby": "No hay colectivos del directorio sobre estos temas. Estos trabajan en {territory}:",
+  "@itemOrganizingNearby": {
+    "placeholders": {
+      "territory": { "type": "String" }
+    }
+  },
   "itemOrganizingSeeAll": "Ver todos",
 
   "sourceTitle": "Medio",
