@@ -13,6 +13,7 @@
         android:layout_width="32dp"
         android:layout_height="32dp"
         android:src="@android:drawable/ic_media_play"
+        android:tint="@color/widget_icono"
         android:layout_marginEnd="10dp"
         android:contentDescription="@string/widget_radio_play" />
 
@@ -27,7 +28,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/widget_radio_cabecera"
-            android:textColor="#CCE0E0E0"
+            android:textColor="@color/widget_texto_secundario"
             android:textSize="10sp"
             android:maxLines="1"
             android:ellipsize="end" />
@@ -37,7 +38,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/widget_radio_sin_radio"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textStyle="bold"
             android:textSize="13sp"
             android:maxLines="1"
@@ -50,6 +51,7 @@
         android:layout_height="40dp"
         android:background="?android:selectableItemBackgroundBorderless"
         android:src="@android:drawable/ic_media_play"
+        android:tint="@color/widget_icono"
         android:contentDescription="@string/widget_radio_play" />
 
     <ImageButton
@@ -58,5 +60,6 @@
         android:layout_height="40dp"
         android:background="?android:selectableItemBackgroundBorderless"
         android:src="@android:drawable/ic_lock_power_off"
+        android:tint="@color/widget_icono"
         android:contentDescription="@string/widget_radio_stop" />
 </LinearLayout>

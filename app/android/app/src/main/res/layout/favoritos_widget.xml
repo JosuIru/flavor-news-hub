@@ -12,7 +12,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/widget_favoritos_cabecera"
-        android:textColor="@android:color/white"
+        android:textColor="@color/widget_texto"
         android:textStyle="bold"
         android:textSize="13sp"
         android:paddingBottom="6dp" />
@@ -28,6 +28,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -37,7 +38,7 @@
             android:layout_weight="1"
             android:maxLines="1"
             android:ellipsize="end"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -52,6 +53,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -61,7 +63,7 @@
             android:layout_weight="1"
             android:maxLines="1"
             android:ellipsize="end"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -76,6 +78,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -85,7 +88,7 @@
             android:layout_weight="1"
             android:maxLines="1"
             android:ellipsize="end"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -94,7 +97,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/widget_favoritos_vacio"
-        android:textColor="#CCE0E0E0"
+        android:textColor="@color/widget_texto_secundario"
         android:textSize="11sp"
         android:visibility="gone"
         android:paddingTop="8dp" />

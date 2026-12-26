@@ -25,13 +25,12 @@
         android:layout_weight="1"
         android:orientation="vertical">
 
-        <!-- Sin `textColor` aquí: el atributo `?android:attr/textColor*`
-             resolvía contra el tema del launcher (no del widget), saliendo
-             negro sobre el fondo oscuro del widget. La factory aplica
-             el color en runtime según el modo claro/oscuro del sistema
-             vía `setTextColor`. -->
+        <!-- Colores por recurso (con pareja en values-night), no por
+             atributo de tema: `?android:attr/textColor*` resolvía contra el
+             tema del launcher y salía negro sobre fondo oscuro. -->
         <TextView
             android:id="@+id/item_fila_titulo"
+            android:textColor="@color/widget_texto"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="13sp"
@@ -41,6 +40,7 @@
 
         <TextView
             android:id="@+id/item_fila_fuente"
+            android:textColor="@color/widget_texto_secundario"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:textSize="11sp"

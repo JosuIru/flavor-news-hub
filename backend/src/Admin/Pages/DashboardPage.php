@@ -48,7 +48,7 @@ final class DashboardPage
         ?>
         <?php if ($conWrap) : ?>
         <div class="wrap">
-            <h1><?php esc_html_e('Flavor News Hub', 'flavor-news-hub'); ?></h1>
+            <h1><?php esc_html_e('Errekatik itsasora', 'flavor-news-hub'); ?></h1>
             <p class="description">
                 <?php esc_html_e('Backend headless: agrega medios alternativos y lista colectivos organizados. Consulta el manifiesto del proyecto para entender qué entra aquí y qué no.', 'flavor-news-hub'); ?>
             </p>

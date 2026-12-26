@@ -1,6 +1,6 @@
 {
   "name": "flavor-news-hub/backend",
-  "description": "Backend WordPress (plugin headless) de Flavor News Hub: CPTs, ingesta RSS y API REST pública.",
+  "description": "Backend WordPress (plugin headless) de Errekatik itsasora: CPTs, ingesta RSS y API REST pública.",
   "type": "wordpress-plugin",
   "license": "AGPL-3.0-or-later",
   "homepage": "https://github.com/JosuIru/flavor-news-hub",

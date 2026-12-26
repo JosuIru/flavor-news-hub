@@ -103,13 +103,6 @@ class ReproductorMusicaWidgetProvider : AppWidgetProvider() {
         views.setOnClickPendingIntent(R.id.musica_btn_playpause, MediaBotones.playPause(context))
         views.setOnClickPendingIntent(R.id.musica_btn_next, MediaBotones.siguiente(context))
 
-        TemaWidget.aplicar(
-            context,
-            views,
-            idFondo = R.id.widget_root,
-            idsTextoPrincipal = listOf(R.id.musica_titulo),
-            idsTextoSecundario = listOf(R.id.musica_cabecera, R.id.musica_artista),
-        )
 
         // Descarga la portada en background y actualiza el widget
         // cuando llega. Si no hay URL o falla, dejamos el icono por

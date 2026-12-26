@@ -1,4 +1,4 @@
-=== Flavor News Hub ===
+=== Errekatik itsasora ===
 Contributors: flavornewshub
 Tags: news, aggregator, rss, headless, collectives
 Requires at least: 6.4
@@ -12,7 +12,7 @@ Backend headless para agregar medios alternativos vía RSS y listar colectivos o
 
 == Description ==
 
-Flavor News Hub convierte una instalación WordPress estándar en backend de una herramienta de comunicación pensada para cerrar el círculo entre **informarse** (vía medios no corporativos) y **actuar** (vía colectivos organizados).
+Errekatik itsasora convierte una instalación WordPress estándar en backend de una herramienta de comunicación pensada para cerrar el círculo entre **informarse** (vía medios no corporativos) y **actuar** (vía colectivos organizados).
 
 Sin algoritmo de engagement. Sin tracking. Sin dark patterns. AGPL-3.0.
 
@@ -51,7 +51,7 @@ Porque te permite autohospedarte sin depender de terceros y reutilizar toda la g
 
 = ¿Cómo descubro fuentes muertas? =
 
-Menú **Flavor News Hub → Estado de fuentes** muestra items 7d/30d por source, última ingesta y error si lo hubo. Categorías automáticas: con errores, muertas (>30d sin items), inactivas (7d-30d), sanas. Botón para desactivar todas las caídas en un click.
+Menú **Errekatik itsasora → Estado de fuentes** muestra items 7d/30d por source, última ingesta y error si lo hubo. Categorías automáticas: con errores, muertas (>30d sin items), inactivas (7d-30d), sanas. Botón para desactivar todas las caídas en un click.
 
 = ¿Qué pasa con los items viejos? =
 
@@ -59,7 +59,7 @@ Purga automática diaria según `item_retention_days` (default 90). Poner 0 desa
 
 = ¿Se integra con Flavor Platform? =
 
-Sí, si Flavor Platform está activo, Flavor News Hub aparece como addon en su dashboard unificado. Si no, funciona por su cuenta.
+Sí, si Flavor Platform está activo, Errekatik itsasora aparece como addon en su dashboard unificado. Si no, funciona por su cuenta.
 
 == Changelog ==
 

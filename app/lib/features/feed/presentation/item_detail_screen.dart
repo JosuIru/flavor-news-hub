@@ -12,8 +12,9 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../../core/api/api_exception.dart';
 import '../../../core/models/collective.dart';
 import '../../../core/models/item.dart';
-import '../../../core/models/paginated_list.dart';
 import '../../../core/providers/api_provider.dart';
+import '../../../core/widgets/icono_ukabila.dart';
+import '../data/colectivos_relacionados.dart';
 import '../../history/data/historial_provider.dart';
 
 /// El botón de "compartir" del detalle comparte el permalink del item en la
@@ -59,57 +60,99 @@ class ConsultaColectivosRelacionados {
   const ConsultaColectivosRelacionados({
     required this.slugsTopicsCsv,
     required this.territorio,
+    this.slugsDestacadosCsv = '',
   });
 
   final String slugsTopicsCsv;
+
+  /// Temáticas de las que habla el titular, de entre las anteriores.
+  final String slugsDestacadosCsv;
   final String territorio;
 
   @override
   bool operator ==(Object other) =>
       other is ConsultaColectivosRelacionados &&
       other.slugsTopicsCsv == slugsTopicsCsv &&
+      other.slugsDestacadosCsv == slugsDestacadosCsv &&
       other.territorio == territorio;
 
   @override
-  int get hashCode => Object.hash(slugsTopicsCsv, territorio);
+  int get hashCode => Object.hash(slugsTopicsCsv, slugsDestacadosCsv, territorio);
 }
 
-/// Colectivos relacionados con un item. Estrategia de varias pasadas
-/// para que la sección "¿Quién se organiza sobre esto?" no quede vacía
-/// en items sin topics asignados (la mayoría de items RSS no traen
-/// topics; el ingester sólo los hereda si están curados en el seed):
+/// Lo que enseña el bloque "¿Quién se organiza sobre esto?".
+class ColectivosRelacionados {
+  const ColectivosRelacionados({
+    this.items = const [],
+    this.porTerritorio = false,
+    this.hayMas = false,
+  });
+
+  final List<ColectivoRelacionado> items;
+
+  /// `true` si ningún colectivo comparte temática y los que se enseñan
+  /// son sólo los de la zona del medio. El bloque lo dice, para no
+  /// presentarlos como si trataran el tema de la noticia.
+  final bool porTerritorio;
+  final bool hayMas;
+}
+
+/// Colectivos relacionados con un item:
 ///
-///  1. Por topic compartido: el matching más fuerte.
-///  2. Si no hay match Y hay territorio del source → fallback a
-///     colectivos del mismo territorio. Es señal débil pero útil para
-///     que el usuario vea "estos grupos están en tu zona".
-///  3. Si nada de lo anterior produce resultados → lista vacía.
+///  1. Por temática compartida, ordenados por afinidad (ver
+///     [ordenarColectivosRelacionados]). Se piden todos los candidatos
+///     —el directorio es pequeño— porque la API los da por orden
+///     alfabético y quedarse con la primera página sesgaba el resultado.
+///  2. Si ninguno comparte temática y el medio tiene territorio, los de
+///     esa zona, marcados como tales.
 final colectivosRelacionadosProvider = FutureProvider.autoDispose
-    .family<PaginatedList<Collective>, ConsultaColectivosRelacionados>(
+    .family<ColectivosRelacionados, ConsultaColectivosRelacionados>(
   (ref, consulta) async {
     final api = ref.watch(flavorNewsApiProvider);
     if (consulta.slugsTopicsCsv.isNotEmpty) {
-      final porTopic = await api.fetchCollectives(
-        topic: consulta.slugsTopicsCsv,
-        perPage: 5,
+      final candidatos = <Collective>[];
+      for (var pagina = 1; pagina <= _maxPaginasCandidatos; pagina++) {
+        final lote = await api.fetchCollectives(
+          topic: consulta.slugsTopicsCsv,
+          page: pagina,
+          perPage: 50,
+        );
+        candidatos.addAll(lote.items);
+        if (!lote.tieneMasPaginas) break;
+      }
+      const limite = 5;
+      final ordenados = ordenarColectivosRelacionados(
+        candidatos: candidatos,
+        slugsDelItem: consulta.slugsTopicsCsv.split(',').toSet(),
+        territorioDelMedio: consulta.territorio,
+        slugsDestacados: consulta.slugsDestacadosCsv.isEmpty
+            ? const {}
+            : consulta.slugsDestacadosCsv.split(',').toSet(),
+        limite: limite,
       );
-      if (porTopic.items.isNotEmpty) return porTopic;
+      if (ordenados.isNotEmpty) {
+        return ColectivosRelacionados(
+          items: ordenados,
+          hayMas: candidatos.length > limite,
+        );
+      }
     }
     if (consulta.territorio.isNotEmpty) {
-      return api.fetchCollectives(
+      final porZona = await api.fetchCollectives(
         territory: consulta.territorio,
         perPage: 5,
       );
+      return ColectivosRelacionados(
+        items: [for (final c in porZona.items) ColectivoRelacionado(c, const [])],
+        porTerritorio: true,
+        hayMas: porZona.tieneMasPaginas,
+      );
     }
-    return const PaginatedList<Collective>(
-      items: [],
-      total: 0,
-      totalPages: 0,
-      page: 1,
-      perPage: 5,
-    );
+    return const ColectivosRelacionados();
   },
 );
+
+const _maxPaginasCandidatos = 4;
 
 class ItemDetailScreen extends ConsumerStatefulWidget {
   const ItemDetailScreen({required this.idItem, super.key});
@@ -374,6 +417,12 @@ class _BloqueOrganizing extends ConsumerWidget {
     final asyncColectivos = ref.watch(colectivosRelacionadosProvider(
       ConsultaColectivosRelacionados(
         slugsTopicsCsv: slugsCsv,
+        slugsDestacadosCsv: (temasDeLosQueHabla(
+          texto: '${item.title} ${item.excerpt}',
+          slugsDelItem: item.topics.map((t) => t.slug).toSet(),
+        ).toList()
+              ..sort())
+            .join(','),
         territorio: territorio,
       ),
     ));
@@ -381,9 +430,17 @@ class _BloqueOrganizing extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          textos.itemOrganizingTitle,
-          style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+        Row(
+          children: [
+            const IconoUkabila(size: 26),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                textos.itemOrganizingTitle,
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+              ),
+            ),
+          ],
         ),
         const SizedBox(height: 8),
         asyncColectivos.when(
@@ -392,26 +449,35 @@ class _BloqueOrganizing extends ConsumerWidget {
             child: Center(child: CircularProgressIndicator(strokeWidth: 2)),
           ),
           error: (_, __) => Text(textos.itemOrganizingEmpty),
-          data: (pagina) {
-            if (pagina.estaVacia) {
+          data: (relacionados) {
+            if (relacionados.items.isEmpty) {
               return Text(textos.itemOrganizingEmpty);
             }
             return Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                for (final colectivo in pagina.items)
+                if (relacionados.porTerritorio)
+                  Text(
+                    textos.itemOrganizingNearby(territorio),
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                for (final relacionado in relacionados.items)
                   ListTile(
                     contentPadding: EdgeInsets.zero,
-                    title: Text(colectivo.name, style: const TextStyle(fontWeight: FontWeight.w600)),
+                    title: Text(
+                      relacionado.colectivo.name,
+                      style: const TextStyle(fontWeight: FontWeight.w600),
+                    ),
                     subtitle: Text(
-                      _subtituloColectivo(colectivo),
+                      _subtituloColectivo(relacionado),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
                     trailing: const Icon(Icons.chevron_right),
-                    onTap: () => GoRouter.of(context).push('/collectives/${colectivo.id}'),
+                    onTap: () =>
+                        GoRouter.of(context).push('/collectives/${relacionado.colectivo.id}'),
                   ),
-                if (pagina.tieneMasPaginas) ...[
+                if (relacionados.hayMas) ...[
                   const SizedBox(height: 8),
                   Align(
                     alignment: Alignment.centerLeft,
@@ -429,10 +495,17 @@ class _BloqueOrganizing extends ConsumerWidget {
     );
   }
 
-  String _subtituloColectivo(Collective c) {
+  /// Territorio y, de sus temáticas, las que comparte con la noticia:
+  /// enseñar las dos primeras del colectivo, casaran o no, hacía que la
+  /// etiqueta no tuviera que ver con el titular.
+  String _subtituloColectivo(ColectivoRelacionado relacionado) {
+    final c = relacionado.colectivo;
+    final temas = relacionado.temasEnComun.isNotEmpty
+        ? relacionado.temasEnComun
+        : c.topics.map((t) => t.name);
     final piezas = <String>[
       if (c.territory.isNotEmpty) c.territory,
-      ...c.topics.take(2).map((t) => t.name),
+      ...temas.take(2),
     ];
     return piezas.join(' · ');
   }

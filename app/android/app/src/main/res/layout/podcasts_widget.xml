@@ -32,7 +32,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/widget_podcasts_cabecera"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textStyle="bold"
             android:textSize="13sp" />
         <!-- Zona táctil de 48dp (mínimo de Material), con el icono
@@ -54,6 +54,7 @@
                 android:padding="12dp"
                 android:scaleType="fitCenter"
                 android:src="@android:drawable/ic_popup_sync"
+                android:tint="@color/widget_icono"
                 android:contentDescription="@string/widget_refrescar" />
             <ProgressBar
                 android:id="@+id/widget_refrescar_spinner"
@@ -73,7 +74,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:divider="#33000000"
+        android:divider="@color/widget_divisor"
         android:dividerHeight="1dp"
         android:scrollbarStyle="outsideOverlay" />
 
@@ -84,7 +85,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/widget_podcasts_vacio"
-        android:textColor="#CCE0E0E0"
+        android:textColor="@color/widget_texto_secundario"
         android:textSize="12sp"
         android:gravity="center"
         android:paddingTop="20dp"

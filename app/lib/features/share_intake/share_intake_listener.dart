@@ -6,7 +6,7 @@ import 'package:go_router/go_router.dart';
 import 'package:receive_sharing_intent/receive_sharing_intent.dart';
 
 /// Escucha intents SEND text/plain que llegan desde otras apps
-/// ("Compartir → Flavor News Hub") y, si detecta una URL http(s), navega
+/// ("Compartir → Errekatik itsasora") y, si detecta una URL http(s), navega
 /// al formulario de proponer medio con el campo pre-rellenado.
 ///
 /// Se registra una sola vez, cuando la app arranca. Gestiona tanto el

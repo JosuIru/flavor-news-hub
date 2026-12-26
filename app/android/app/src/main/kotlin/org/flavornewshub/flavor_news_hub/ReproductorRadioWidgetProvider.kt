@@ -88,13 +88,6 @@ class ReproductorRadioWidgetProvider : AppWidgetProvider() {
         views.setOnClickPendingIntent(R.id.radio_btn_playpause, MediaBotones.playPause(context))
         views.setOnClickPendingIntent(R.id.radio_btn_stop, MediaBotones.stop(context))
 
-        TemaWidget.aplicar(
-            context,
-            views,
-            idFondo = R.id.widget_root,
-            idsTextoPrincipal = listOf(R.id.radio_nombre),
-            idsTextoSecundario = listOf(R.id.radio_cabecera),
-        )
 
         appWidgetManager.updateAppWidget(widgetId, views)
     }

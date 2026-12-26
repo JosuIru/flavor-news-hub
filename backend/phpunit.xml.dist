@@ -14,6 +14,10 @@
     <testsuites>
         <testsuite name="flavor-news-hub">
             <directory suffix="Test.php">./tests</directory>
+            <!-- Los tests de tests/unit usan stubs de WordPress (WP_Post,
+                 get_post_meta…) y tienen su propia suite: phpunit-unit.xml.dist.
+                 Con el WordPress real cargado no pueden construir sus dobles. -->
+            <exclude>./tests/unit</exclude>
         </testsuite>
     </testsuites>
 

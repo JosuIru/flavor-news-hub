@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/widget_favoritos_cabecera"
-        android:textColor="@android:color/white"
+        android:textColor="@color/widget_texto"
         android:textStyle="bold"
         android:textSize="13sp"
         android:paddingBottom="6dp" />
@@ -26,6 +26,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -33,7 +34,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/widget_preview_favorito_1"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -47,6 +48,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -54,7 +56,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/widget_preview_favorito_2"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 
@@ -68,6 +70,7 @@
             android:layout_width="20dp"
             android:layout_height="20dp"
             android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:tint="@color/widget_icono"
             android:layout_marginEnd="8dp"
             android:contentDescription="@null" />
         <TextView
@@ -75,7 +78,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="@string/widget_preview_favorito_3"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textSize="13sp" />
     </LinearLayout>
 </LinearLayout>

@@ -107,7 +107,7 @@ abstract class AppLocalizations {
   /// Nombre visible de la aplicación.
   ///
   /// In es, this message translates to:
-  /// **'Flavor News Hub'**
+  /// **'Errekatik itsasora'**
   String get appName;
 
   /// Lema mostrado en Acerca de.
@@ -614,6 +614,12 @@ abstract class AppLocalizations {
   /// **'Aún no hay colectivos verificados en este directorio sobre estas temáticas. Si tu colectivo encaja, puedes darlo de alta.'**
   String get itemOrganizingEmpty;
 
+  /// No description provided for @itemOrganizingNearby.
+  ///
+  /// In es, this message translates to:
+  /// **'No hay colectivos del directorio sobre estos temas. Estos trabajan en {territory}:'**
+  String itemOrganizingNearby(String territory);
+
   /// No description provided for @itemOrganizingSeeAll.
   ///
   /// In es, this message translates to:
@@ -971,7 +977,7 @@ abstract class AppLocalizations {
   /// No description provided for @shareAppMessage.
   ///
   /// In es, this message translates to:
-  /// **'Flavor News Hub — Una app, todos los medios alternativos\n\nQué encontrarás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por fecha. Sin algoritmo.\n• Vídeos y canales de TV libres.\n• Radios en directo y podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos y mapa para encontrarlos.\n• Sin publicidad, sin tracking, sin cuenta.\n\nInstalación en Android:\n1. Toca el enlace para descargar el APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador te avisará de que el archivo \"podría dañar tu dispositivo\". Pulsa \"Conservar\" (o \"Descargar igualmente\").\n3. Abre el APK descargado. La primera vez Android te pedirá permiso para que tu navegador instale apps desde fuentes desconocidas — concédelo.\n4. Es posible que aparezca otro aviso de Google Play Protect tipo \"esta app no se ha verificado\" o \"puede ser peligrosa\". Pulsa \"Instalar de todos modos\" (o \"Más detalles\" → \"Instalar de todos modos\").\n5. Listo. Abre la app.\n\nPor qué salen esos avisos: Android marca como \"no verificada\" cualquier app que no venga de Google Play, aunque sea código abierto y auditable. Flavor News Hub es libre (AGPL-3.0), todo el código está en GitHub y no envía telemetría — los avisos son la política por defecto de Android, no un problema real de la app.\n\nCódigo abierto · AGPL-3.0'**
+  /// **'Errekatik itsasora — Una app, todos los medios alternativos\n\nQué encontrarás:\n• Titulares de medios alternativos (es/eu/ca/gl), ordenados por fecha. Sin algoritmo.\n• Vídeos y canales de TV libres.\n• Radios en directo y podcasts.\n• Música libre (Funkwhale, Audius, Jamendo, Archive.org).\n• Directorio de colectivos y mapa para encontrarlos.\n• Sin publicidad, sin tracking, sin cuenta.\n\nInstalación en Android:\n1. Toca el enlace para descargar el APK:\n   https://github.com/JosuIru/flavor-news-hub/releases/latest/download/flavor-news-hub-app.apk\n2. El navegador te avisará de que el archivo \"podría dañar tu dispositivo\". Pulsa \"Conservar\" (o \"Descargar igualmente\").\n3. Abre el APK descargado. La primera vez Android te pedirá permiso para que tu navegador instale apps desde fuentes desconocidas — concédelo.\n4. Es posible que aparezca otro aviso de Google Play Protect tipo \"esta app no se ha verificado\" o \"puede ser peligrosa\". Pulsa \"Instalar de todos modos\" (o \"Más detalles\" → \"Instalar de todos modos\").\n5. Listo. Abre la app.\n\nPor qué salen esos avisos: Android marca como \"no verificada\" cualquier app que no venga de Google Play, aunque sea código abierto y auditable. Errekatik itsasora es libre (AGPL-3.0), todo el código está en GitHub y no envía telemetría — los avisos son la política por defecto de Android, no un problema real de la app.\n\nCódigo abierto · AGPL-3.0'**
   String get shareAppMessage;
 
   /// No description provided for @onboardingTerritoryTitle.
@@ -1049,7 +1055,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsBackendUrlDescription.
   ///
   /// In es, this message translates to:
-  /// **'Si cambias esto, la app consumirá los datos de otra instancia de Flavor News Hub.'**
+  /// **'Si cambias esto, la app consumirá los datos de otra instancia de Errekatik itsasora.'**
   String get settingsBackendUrlDescription;
 
   /// No description provided for @settingsAbout.
@@ -1175,7 +1181,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsBackupImportInvalid.
   ///
   /// In es, this message translates to:
-  /// **'El fichero no es una copia de seguridad válida de Flavor News Hub.'**
+  /// **'El fichero no es una copia de seguridad válida de Errekatik itsasora.'**
   String get settingsBackupImportInvalid;
 
   /// No description provided for @settingsBackupImportError.
@@ -1367,7 +1373,7 @@ abstract class AppLocalizations {
   /// No description provided for @donationsIntro.
   ///
   /// In es, this message translates to:
-  /// **'Flavor News Hub es libre y sin publicidad. Si te es útil, estas son las formas de sostenerlo.'**
+  /// **'Errekatik itsasora es libre y sin publicidad. Si te es útil, estas son las formas de sostenerlo.'**
   String get donationsIntro;
 
   /// No description provided for @donationsKofi.
@@ -1427,7 +1433,7 @@ abstract class AppLocalizations {
   /// No description provided for @donationsShareMessage.
   ///
   /// In es, this message translates to:
-  /// **'Flavor News Hub: app de noticias federada, sin algoritmo ni publicidad.'**
+  /// **'Errekatik itsasora: app de noticias federada, sin algoritmo ni publicidad.'**
   String get donationsShareMessage;
 
   /// No description provided for @donationsOtherWays.
@@ -1597,6 +1603,36 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Escribe para buscar música federada.'**
   String get musicSearchPrompt;
+
+  /// No description provided for @raveroDescription.
+  ///
+  /// In es, this message translates to:
+  /// **'Música que se compone sola mientras suena.'**
+  String get raveroDescription;
+
+  /// No description provided for @raveroListen.
+  ///
+  /// In es, this message translates to:
+  /// **'Escuchar'**
+  String get raveroListen;
+
+  /// No description provided for @raveroCreate.
+  ///
+  /// In es, this message translates to:
+  /// **'Crear'**
+  String get raveroCreate;
+
+  /// No description provided for @raveroYourSong.
+  ///
+  /// In es, this message translates to:
+  /// **'Tu canción'**
+  String get raveroYourSong;
+
+  /// No description provided for @raveroOpensInBrowser.
+  ///
+  /// In es, this message translates to:
+  /// **'Se abre en el navegador'**
+  String get raveroOpensInBrowser;
 
   /// No description provided for @musicGenresHeader.
   ///
@@ -1885,6 +1921,18 @@ abstract class AppLocalizations {
   /// In es, this message translates to:
   /// **'Una herramienta sencilla para romper el circuito entre informarse y actuar. Sin algoritmo de engagement, sin tracking, sin publicidad. AGPL-3.0.'**
   String get aboutManifestoBody;
+
+  /// No description provided for @aboutNombreHeader.
+  ///
+  /// In es, this message translates to:
+  /// **'Por qué este nombre'**
+  String get aboutNombreHeader;
+
+  /// No description provided for @aboutNombreBody.
+  ///
+  /// In es, this message translates to:
+  /// **'Errekatik itsasora: del arroyo hasta el mar.\n\nEs un guiño a «del río hasta el mar», lema de solidaridad con Palestina, y lo llevamos a conciencia.\n\nEstá en euskera porque lo hacemos desde Euskal Herria.\n\nY es lo que cabe aquí: muchas voces y colectivos distintos, como arroyos que van a dar al mismo mar.'**
+  String get aboutNombreBody;
 
   /// No description provided for @aboutRepository.
   ///

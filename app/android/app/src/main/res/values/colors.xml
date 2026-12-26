@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="splash_background">#222327</color>
-    <color name="brand_primary">#222327</color>
+    <color name="splash_background">#16171A</color>
+    <color name="brand_primary">#16171A</color>
     <color name="brand_on_primary">#ffffff</color>
+    <!-- Colores de los widgets. Tienen pareja en values-night: quien pinta
+         el widget es el launcher, y al cambiar el móvil de claro a oscuro
+         los vuelve a resolver él solo, sin esperar a que la app actualice. -->
+    <color name="widget_fondo_color">#FFFFFF</color>
+    <color name="widget_borde">#1F000000</color>
+    <color name="widget_texto">#111111</color>
+    <color name="widget_texto_secundario">#99000000</color>
+    <color name="widget_divisor">#1F000000</color>
+    <color name="widget_icono">#111111</color>
 </resources>

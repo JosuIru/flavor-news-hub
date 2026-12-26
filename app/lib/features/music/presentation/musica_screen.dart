@@ -15,6 +15,7 @@ import '../data/archive_org_client.dart';
 import '../data/audius_client.dart';
 import '../data/funkwhale_client.dart';
 import '../data/jamendo_client.dart';
+import 'tarjeta_ravero.dart';
 
 /// Cuerpo reutilizable (sin Scaffold) para embeber la búsqueda de música
 /// dentro de una pestaña o de una pantalla full-screen.
@@ -539,6 +540,7 @@ class _InicioRapido extends ConsumerWidget {
     return ListView(
       padding: const EdgeInsets.only(bottom: 16),
       children: [
+        const TarjetaRavero(),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
           child: Text(

@@ -26,14 +26,14 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/widget_musica_cabecera"
-            android:textColor="#CCE0E0E0"
+            android:textColor="@color/widget_texto_secundario"
             android:textSize="10sp"
             android:maxLines="1" />
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/widget_preview_musica_titulo"
-            android:textColor="@android:color/white"
+            android:textColor="@color/widget_texto"
             android:textStyle="bold"
             android:textSize="13sp"
             android:maxLines="1" />
@@ -41,7 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/widget_preview_musica_artista"
-            android:textColor="#CCE0E0E0"
+            android:textColor="@color/widget_texto_secundario"
             android:textSize="11sp"
             android:maxLines="1" />
     </LinearLayout>
@@ -56,16 +56,19 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:src="@android:drawable/ic_media_previous"
+            android:tint="@color/widget_icono"
             android:contentDescription="@null" />
         <ImageView
             android:layout_width="36dp"
             android:layout_height="36dp"
             android:src="@android:drawable/ic_media_pause"
+            android:tint="@color/widget_icono"
             android:contentDescription="@null" />
         <ImageView
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:src="@android:drawable/ic_media_next"
+            android:tint="@color/widget_icono"
             android:contentDescription="@null" />
     </LinearLayout>
 </LinearLayout>
