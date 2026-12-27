@@ -9,7 +9,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:url_launcher/url_launcher.dart';
 
 import '../../history/data/historial_provider.dart';
 import '../data/configuracion_backup.dart';
@@ -23,6 +22,7 @@ import '../../../core/services/settings_sync.dart';
 import '../../../core/widgets/pantalla_error.dart';
 import '../../../core/utils/territory_normalizer.dart';
 import '../../actualizaciones/data/actualizaciones_provider.dart';
+import '../../actualizaciones/presentation/instalador_actualizacion.dart';
 import '../../widgets/widgets_refrescador.dart';
 
 /// Ajustes completos de la app: idioma UI, tema, tamaño de texto, URL de
@@ -266,7 +266,7 @@ class SettingsScreen extends ConsumerWidget {
   /// cache del backend: limpiamos las dos claves de SharedPreferences
   /// donde el provider guarda la última respuesta y su timestamp, y
   /// luego invalidamos el provider para que vuelva a pedir. Si hay
-  /// actualización, abrimos directamente la release en el navegador —
+  /// actualización, ofrecemos descargarla e instalarla desde la app —
   /// no dependemos del diálogo automático de `AvisoActualizacion`
   /// (cuyo flag `_mostrado` puede estar a `true` si ya apareció).
   /// Exporta toda la configuración (ajustes + favoritos + guardados/útiles)
@@ -423,19 +423,28 @@ class SettingsScreen extends ConsumerWidget {
         ));
         return;
       }
-      final url = estado.urlRelease ?? estado.urlDescarga;
-      if (url == null || url.isEmpty) return;
+      final urlDescarga = estado.urlDescarga ?? '';
+      if (urlDescarga.isEmpty) return;
+      final versionRemota = estado.versionRemota ?? '';
       messenger.hideCurrentSnackBar();
       messenger.showSnackBar(SnackBar(
         content: Text(
-          textos.settingsCheckUpdateAvailable(estado.versionRemota ?? ''),
+          textos.settingsCheckUpdateAvailable(versionRemota),
         ),
         action: SnackBarAction(
           label: textos.updateDownload,
           onPressed: () async {
-            final uri = Uri.tryParse(url);
-            if (uri == null) return;
-            await launchUrl(uri, mode: LaunchMode.externalApplication);
+            // Mismo flujo que el diálogo automático: descarga el APK
+            // dentro de la app y lanza el instalador (con el navegador
+            // como último recurso si algo falla).
+            if (!context.mounted) return;
+            await descargarEInstalarActualizacion(
+              context: context,
+              ref: ref,
+              url: urlDescarga,
+              version: versionRemota,
+              textos: textos,
+            );
           },
         ),
         duration: const Duration(seconds: 8),
